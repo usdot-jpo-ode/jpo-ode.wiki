@@ -38,8 +38,17 @@ Testing the import functionality is performed through dropping one or multiple f
 1. Verify that the files in the 'backup' subfolder have been renamed by prepending a 10 digit number to the original name and changing the extension from '.uper' to '.pbo' (e.g., if the original name was 'file.uper', the new name would be '1728446864-file.pbo')
 
 ### File Authentication
+_NOTE: Currently authentication is not implemented and cannot be tested. This section will be updated when authentication is implemented_
+
 ### File Decoding
-### BSM Data Delivery
+_NOTE: This test is concerned with the ability to decode the ASN.1 data. It is not meant to verify data validation, sanitization, or other types of processing._
+
+1. Stop the ODE if running. Remove any files in the inbox folder and the backup subfolder of the inbox.
+1. Start the ODE. 
+1. Connect the client application.
+1. Drop a BSM data file in the inbox folder for which all data elements are known. Capture the decoded JSON output in the client application. 
+1. Perform a data element by data element comparison between the input BSM data and the JSON output. The test is successful if the data elements have identical values in the two representations.
+
 
 
 
