@@ -18,11 +18,11 @@ The following major functionality is verified by this test:
 ### Acceptance Test
 _NOTE: Failure of any step in the Acceptance Test automatically leads to the failure of the entire Test 1._
 
-Identify which folder is designated by the ODE configuration as the ODE inbox folder (or upload folder). If the ODE configuration does not specify a folder, create an inbox folder and modify the configuration to point to it. If the folder exists, delete all the files it may contain.
-Start the ODE. 
-Start the client application and connect it to the ODE.
-Drop a file containing ASN.1-encoded BSM data into the inbox folder. 
-Verify that the client application receives the BSM data in JSON format within two seconds.
+1. Identify which folder is designated by the ODE configuration as the ODE inbox folder (or upload folder). If the ODE configuration does not specify a folder, create an inbox folder and modify the configuration to point to it. If the folder exists, delete all the files it may contain.
+1. Start the ODE. 
+1. Start the client application and connect it to the ODE.
+1. Drop a file containing ASN.1-encoded BSM data into the inbox folder. 
+1. Verify that the client application receives the BSM data in JSON format within two seconds.
 
  
 ### File Import
