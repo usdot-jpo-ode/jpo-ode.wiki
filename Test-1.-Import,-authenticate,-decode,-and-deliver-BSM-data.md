@@ -26,7 +26,7 @@ _NOTE: Failure of any step in the Acceptance Test automatically leads to the fai
 
  
 ### File Import
-Testing the import functionality is performed through dropping one or multiple files containing known BSM data which is encoded in ASN.1 format. These files may need to be created using a separate utility.
+Testing the import functionality is performed through dropping one or multiple files containing known BSM data which is encoded in ASN.1 format. These files may need to be created using a separate utility. The files must contain valid BSM data, must have unique names, and must have the extension '.uper' for the ODE to recognize them.
 
 #### File Ingestion
 1. Stop the ODE if it is running. Remove all files from the 'backup' folder of the inbox folder. Drop a number of BSM data files in the inbox folder. Start up the ODE. Verify that the files have disappeared from the inbox folder within 1 second.
