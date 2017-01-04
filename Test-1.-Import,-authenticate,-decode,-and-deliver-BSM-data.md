@@ -16,6 +16,11 @@ The following major functionality is verified by this test:
 
 ## Procedure
 ### Acceptance Test
+_NOTE: Failure of any step in the Acceptance Test automatically leads to the failure of the entire Test 1._
+Identify which folder is designated by the ODE configuration as the ODE inbox folder (or upload folder). If the ODE configuration does not specify a folder, create an inbox folder and modify the configuration to point to it.
+Start the ODE. 
+Start the client application and connect it to the ODE
+ 
 ### File Import
 #### File Ingestion
 #### File Backup and Backup management
