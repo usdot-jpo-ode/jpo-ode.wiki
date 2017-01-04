@@ -18,7 +18,7 @@ The following major functionality is verified by this test:
 ### Acceptance Test
 _NOTE: Failure of any step in the Acceptance Test automatically leads to the failure of the entire Test 1._
 
-1. Identify which folder is designated by the ODE configuration as the ODE inbox folder (or upload folder). If the ODE configuration does not specify a folder, create an inbox folder and modify the configuration to point to it. If the folder exists, delete all the files it may contain.
+1. Identify which folder is designated by the ODE configuration as the ODE inbox folder (or upload folder). If the ODE configuration does not specify a folder, create an inbox folder and modify the configuration to point to it. If the folder exists, delete all the files it may contain. It is assumed that this configuration is set up correctly for the remainder of the tests, unless otherwise specified.
 1. Start the ODE. 
 1. Start the client application and connect it to the ODE.
 1. Drop a file containing ASN.1-encoded BSM data into the inbox folder. 
@@ -26,7 +26,13 @@ _NOTE: Failure of any step in the Acceptance Test automatically leads to the fai
 
  
 ### File Import
+Testing the import functionality is performed through dropping one or multiple files containing known BSM data which is encoded in ASN.1 format. These files may need to be created using a separate utility.
+
 #### File Ingestion
+1. Stop the ODE if it is running. Remove all files from the 'backup' folder of the inbox folder. Drop a number of BSM data files in the inbox folder. Start up the ODE. Verify that the files have disappeared from the inbox folder within 1 second.
+1. Start up the ODE if not running. Verify that the inbox folder is empty. Drop one BSM data file in the inbox folder. Verify that the file disappears from the inbox folder within 1 second. 
+1. Start up the ODE if not running. Verify that the inbox folder is empty. Drop multiple BSM data files (between 10 and 100). Verify that the files disappear from the inbox folder within 5 seconds.
+
 #### File Backup and Backup management
 ### File Authentication
 ### File Decoding
