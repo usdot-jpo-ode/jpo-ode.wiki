@@ -34,6 +34,9 @@ Testing the import functionality is performed through dropping one or multiple f
 1. Start up the ODE if not running. Verify that the inbox folder is empty. Drop multiple BSM data files (between 10 and 100). Verify that the files disappear from the inbox folder within 5 seconds.
 
 #### File Backup and Backup management
+1. Stop the ODE if it is running. Remove all files from the 'backup' folder of the inbox folder. Drop a number of BSM data files in the inbox folder. Start up the ODE. Verify that the files have been renamed and moved to the 'backup' subfolder of the inbox folder. 
+1. Verify that the files in the 'backup' subfolder have been renamed by prepending a 10 digit number to the original name and changing the extension from '.uper' to '.pbo' (e.g., if the original name was 'file.uper', the new name would be '1728446864-file.pbo')
+
 ### File Authentication
 ### File Decoding
 ### BSM Data Delivery
