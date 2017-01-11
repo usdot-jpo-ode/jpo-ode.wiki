@@ -1,10 +1,11 @@
 ## Goal
 The goal of this test is to verify that all the BSM data delivered to the ODE is imported, authenticated, decoded and delivered to the ODE client(s) subscribed to this data.
 The following major functionality is verified by this test:
-1. The ODE imports files containing BSM data (which are deposited in a predefined directory by the OBEs)
+
+1. The ODE imports files containing BSM data (which are deposited in a configures directory). The files are expected to be dropped there by the OBU or RSU.
 2. The ODE authenticates the files 
-3. The ODE decodes the files (from ASN.1 to JSON format)
-4. The ODE places each BSM (in JSON format) on a messaging queue (Kafka)
+3. The ODE decodes the files (from ASN.1 to Java objects)
+4. The ODE places each BSM Java Object on a Kafka message topic to be available to other services for consumption and processing
 5. The ODE delivers each BSM (in JSON format) to the subscribers
 
 ## Scope and limitations
@@ -26,7 +27,7 @@ _NOTE: Failure of any step in the Acceptance Test automatically leads to the fai
 
  
 ### File Import
-Testing the import functionality is performed through dropping one or multiple files containing known BSM data which is encoded in ASN.1 format. These files may need to be created using a separate utility. The files must contain valid BSM data, must have unique names, and must have the extension '.uper' for the ODE to recognize them.
+Testing the import functionality is performed through dropping one or multiple files containing known BSM data which is encoded in ASN.1 format. These files may need to be created using a separate utility. The files must contain valid BSM data in ASN.1 either HEX formatted or binary Unaligned PER (UPER) encoded messages and must have unique names. If the file contains binary data, it must have the extension '.uper' for the ODE to recognize it as binary and process it correctly.
 
 #### File Ingestion
 1. Stop the ODE if it is running. Remove all files from the 'backup' folder of the inbox folder. Drop a number of BSM data files in the inbox folder. Start up the ODE. Verify that the files have disappeared from the inbox folder within 1 second.
@@ -39,18 +40,5 @@ Testing the import functionality is performed through dropping one or multiple f
 
 ### File Authentication
 _NOTE: Currently authentication is not implemented and cannot be tested. This section will be updated when authentication is implemented_
-
-### File Decoding
-_NOTE: This test is concerned with the ability to decode the ASN.1 data. It is not meant to verify data validation, sanitization, or other types of processing._
-
-1. Stop the ODE if running. Remove any files in the inbox folder and the backup subfolder of the inbox.
-1. Start the ODE. 
-1. Connect the client application.
-1. Drop a BSM data file in the inbox folder for which all data elements are known. Capture the decoded JSON output in the client application. 
-1. Perform a data element by data element comparison between the input BSM data and the JSON output. The test is successful if the data elements have identical values in the two representations.
-
-
-
-
 
 ## Actions and Results
