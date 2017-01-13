@@ -1,0 +1,35 @@
+13:53:29 [main] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Initializing services on host BAHCND4423R0W 
+13:54:43 [http-nio-8080-exec-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Deleting existing file: uploads\bsm.uper 
+13:54:43 [http-nio-8080-exec-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Copying file bsm.uper to uploads 
+13:54:43 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - New file detected: bsm.uper 
+13:54:43 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Processing file uploads\bsm.uper 
+13:54:43 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Disposing file 
+17:09:00 [main] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Initializing services on host BAHCND4423R0W 
+17:10:00 [http-nio-8080-exec-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Deleting existing file: uploads\bsm.uper 
+17:10:00 [http-nio-8080-exec-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Copying file bsm.uper to uploads 
+17:10:00 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - New file detected: bsm.uper 
+17:10:00 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Processing file uploads\bsm.uper 
+17:10:00 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Disposing file 
+17:10:32 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - New file detected: bsm.uper 
+17:10:33 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Processing file uploads\bsm.uper 
+17:10:33 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Disposing file 
+17:12:32 [main] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Initializing services on host BAHCND4423R0W 
+17:16:49 [main] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Initializing services on host BAHCND4423R0W 
+17:18:14 [main] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Initializing services on host BAHCND4423R0W 
+17:19:02 [http-nio-8080-exec-6] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Deleting existing file: uploads\bsm.uper 
+17:19:02 [http-nio-8080-exec-6] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Copying file bsm.uper to uploads 
+17:19:02 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - New file detected: bsm.uper 
+17:19:02 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Processing file uploads\bsm.uper 
+17:19:02 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Disposing file 
+17:30:15 [main] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Initializing services on host BAHCND4423R0W 
+17:33:16 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - New file detected: bsm.uper 
+17:33:17 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Processing file uploads\bsm.uper 
+17:33:18 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Disposing file 
+17:34:12 [http-nio-8080-exec-7] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Deleting existing file: uploads\bsm.uper 
+17:34:12 [http-nio-8080-exec-7] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Copying file bsm.uper to uploads 
+17:34:12 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - New file detected: bsm.uper 
+17:34:12 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Processing file uploads\bsm.uper 
+17:34:12 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Disposing file 
+17:35:15 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - New file detected: bsm.uper 
+17:35:16 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Processing file uploads\bsm.uper 
+17:35:16 [pool-1-thread-1] INFO  u.d.i.jpo.ode.eventlog.EventLogger - Disposing file 
