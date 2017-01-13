@@ -42,3 +42,5 @@ Testing the import functionality is performed through dropping one or multiple f
 _NOTE: Currently authentication is not implemented and cannot be tested. This section will be updated when authentication is implemented_
 
 ## Actions and Results
+
+![](https://drive.google.com/open?id=0BzWUohgaz_N9Zk1WcDJ4bXdtekU)
