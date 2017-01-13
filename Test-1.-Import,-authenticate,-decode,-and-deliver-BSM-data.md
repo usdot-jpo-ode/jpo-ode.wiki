@@ -40,8 +40,13 @@ Testing the import functionality is performed through dropping one or multiple f
 1. Stop the ODE if it is running. Remove all files from the 'backup' folder of the inbox folder. Drop a number of BSM data files in the inbox folder. Start up the ODE. Verify that the files have been renamed and moved to the 'backup' subfolder of the inbox folder. 
 1. Verify that the files in the 'backup' subfolder have been renamed by prepending a 10 digit number to the original name and changing the extension from '.uper' to '.pbo' (e.g., if the original name was 'file.uper', the new name would be '1728446864-file.pbo')
 
+### BSM Content Verification
+1. Stop the ODE if it is running. Remove all files from the 'backup' folder of the inbox folder. Drop a BSM data file for which the content and values of data elements are known in the inbox folder. Start up the ODE. Verify that the file has been processed.
+1. Verify that the JSON output of the ODE corresponds to the expected data elements and their values (based on the knowledge of the BSM data file).
+
 ### File Authentication
 _NOTE: Currently authentication is not implemented and cannot be tested. This section will be updated when authentication is implemented_
+
 
 ## Actions and Results
 
