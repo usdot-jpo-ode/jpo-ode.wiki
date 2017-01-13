@@ -43,4 +43,4 @@ _NOTE: Currently authentication is not implemented and cannot be tested. This se
 
 ## Actions and Results
 
-![](https://drive.google.com/open?id=0BzWUohgaz_N9Zk1WcDJ4bXdtekU)
+![](http://imgur.com/a/qN6nP)
