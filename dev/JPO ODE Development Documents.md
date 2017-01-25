@@ -1,4 +1,4 @@
 ## JPO ODE Development Documentation
 
-- [Manage SNMP](Manage_SNMP.md)
-- [Event Logger](EventLogger.md)
+- [Manage SNMP](Manage SNMP)
+- [Event Logger](Event Logger)
