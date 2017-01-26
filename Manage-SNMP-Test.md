@@ -14,7 +14,7 @@ To make a heartbeat call, it must include two pieces of information to identify 
 ## API Details
 
 ```
-/rsuHeartbeat?ip=<ip_address>&oid=<oid_string>
+GET /rsuHeartbeat?ip=<ip_address>&oid=<oid_string>
 ```
 
 ## Web Based View
