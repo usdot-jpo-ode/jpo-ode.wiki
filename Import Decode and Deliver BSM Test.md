@@ -51,7 +51,7 @@ _NOTE: Currently authentication is not implemented and cannot be tested. This se
 ## Actions and Results
 
 ### Deposit and Subscribe Test Results
-[Test 1 Results (1/13/17)](../tests/test_1_results.docx)
+[Test 1 Results (1/13/17)](files/test_1_results.docx)
 ![](images/screenshot1.png)
 ![](images/screenshot2.png)
 ![](images/screenshot3.png)
@@ -59,7 +59,7 @@ _NOTE: Currently authentication is not implemented and cannot be tested. This se
 ![](images/screenshot5.png)
 
 ### Event Log Test Results
-[Log Results (1/13/17)](../tests/Events.log)
+[Log Results (1/13/17)](files/Events.log)
 
 Here's an excerpt from the event log
 ```
