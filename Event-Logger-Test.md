@@ -28,7 +28,7 @@ The following major functionality is verified by this test:
 18. Modify the configuration file in the container to turn logging level of Events.log to "INFO"
 19. Save the changes on the container
 20. Using jconsole navigate to the operations level of ch.qos.logback folder
-21. Select reloadbyfilename and input logback.xml
+21. Enter the name of the logger configuration file, logback.xml, and press reloadbyfilename button.
 22. Enter the button and a dialog box saying your modification was successful should appear
 23. Upload another file on the web interface noting the time the message was uploaded
 24. Check the Events.log to verify new log messages were propogated
