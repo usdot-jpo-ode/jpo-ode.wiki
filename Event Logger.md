@@ -1,4 +1,5 @@
 #Logging Framework - Logback
+
 ## Log Levels
 1. ALL - Logger reports to all levels below
 2. DEBUG - Logger reports debug information
@@ -8,6 +9,7 @@
 6. OFF - Turns off the logger
 7. TRACE - Logger reports more specific debug information
 8. WARN - Logger reports application warnings
+
 ## Current Logging setup
 - As it stands, the current logging framework has two separate log files.
 The first log file is for application output called ode.log. Application debug
@@ -18,7 +20,9 @@ services a message goes through inside of the system.
 four loggers and two appenders for the respective files. The logback framework
 has the ability to set time based file deletion, and rolling archive file naming. 
 For the full list of features visit this URL: https://logback.qos.ch/manual/
+
 ## Procedure to use new logging functionality
+
 ### Steps to turn on/off logging during application runtime.
 1. Start ode, Kafka, and Zookeeper as normal.
 2. In a new terminal window run "jconsole".
