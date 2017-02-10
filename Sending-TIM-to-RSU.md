@@ -1,4 +1,3 @@
-# Sending TIM Messages
 The goal of this feature is to enable RSU's to receive TIM messages through the ODE. The designed functionality will enable users to implement a RESTful Endpoint to send TIM related messages that would be sent directly to the RSU devices to be decoded for the users.
 
 The following sections highlight the steps that the development team took to design/build the groundwork for this feature. In subsequent sprints, additional TIM fields will be included to represent the entire time message.
