@@ -11,5 +11,8 @@ This is the response returned by the RSU with an errorStatus=0, indicating no er
 
 ### Full pipeline test
 - A JSON containing the minimum required fields for encoding was populated and sent via a POST request to the REST endpoint `/travelerMessage`
-- The endpoint returned the response from the RSU, showing errorStatus=0 and errorIndex=0, indicating that no errors occured
+[[images/postmansend.png]]
+- The endpoint returned the response from the RSU, showing errorStatus=0 and errorIndex=0, indicating that no errors occurred
+[[images/postmanreceive.png]]
 - The RSU was then queried with the command-line NET-SNMP command "snmpget", which showed that the encoded TIM had actually been stored on the RSU
+[[images/snmpget.png]]
