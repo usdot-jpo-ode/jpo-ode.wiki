@@ -16,7 +16,7 @@ This is the response returned by the RSU with an errorStatus=0, indicating no er
 [[images/postmanreceive.png]]
 - The RSU was then queried with the command-line NET-SNMP command "snmpget", which showed that the encoded TIM had actually been stored on the RSU
 ```
-$ snmpget -v3 -u v3user -a MD5 -A password -l authNoPriv 24.56.178.134 1.0.15628.4.1.4.1.9.3
+$ snmpget -v3 -u v3user -a MD5 -A password -l authNoPriv <ip> 1.0.15628.4.1.4.1.9.3
 
 iso.0.15628.4.1.4.1.9.3 = Hex-STRING: 00 10 02 40 00 00 00 00 00 00 00 00 00 88 00 00 
 86 00 
