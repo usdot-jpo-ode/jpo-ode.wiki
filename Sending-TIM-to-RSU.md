@@ -2,7 +2,7 @@ The goal of this feature is to enable RSU's to receive TIM messages through the 
 
 The following sections highlight the steps that the development team took to design/build the groundwork for this feature. In subsequent sprints, additional TIM fields will be included to represent the entire time message.
 
-User flow: POST /travelerMessage -> Asn.1 TravelerInformation Object -> HEX String -> SMNP SET -> RSU 
+User flow: POST /tim -> Asn.1 TravelerInformation Object -> HEX String -> SMNP SET -> RSU 
 
 Highlighted Subtasks:
 
