@@ -30,8 +30,6 @@ You should receive a detailed plain text response that looks like the following 
 
 An additional method way to interact with the heartbeat service is through the existing web interface located at the root of the application. On it, a user will see a section for RSU SNMP Query and may enter in the same IP and OID information as the API Endpoint.
 
-![RSU Status](images/rsu_query.png)
-
 ### Additional Features/ Discussion Points
 
 - SNMP v3 discussion needed surrounding v2, v1 support
