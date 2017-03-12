@@ -14,7 +14,7 @@ Successfully submit a TravelerInformation message to the ODE to be sent to the S
         ode.ddsCasPassword=<SDWPASSWORD>
 ```
 8.	Open postman or other RESTful service to send requests to the url for TIM messages(localhost:8080/tim)
-9.	Create a valid TIM message based off of the Template found in the jpo-ode/data/TIM_Message_Testing_Files folder referencing the static classes in TravelerInputData class for the required spelling/input fields.
+9.	Create a valid TIM message based off of the Template found in the jpo-ode/data/TIM_Message_Testing_Files folder referencing the static classes in J2735TravelerInputData class for the required spelling/input fields.
 10.	For this test, the file “TimTestoldRegion.json” will be used.
 11.	Copy and paste that request in the body portion of postman
 12.	Send the request
