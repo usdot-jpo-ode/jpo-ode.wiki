@@ -7,12 +7,10 @@ Successfully submit a TravelerInformation message to the ODE to be sent to the S
 3.	Update NW and SE Lat/Longs to fit the tim.serviceRegion JSON object you will be submitting ( or larger region)
 4.	Change the encoding type to json
 5.	Submit a query to show that no messages are present
-6.	Start ODE as normal through steps found in the README
-7.	Update the effective ```application.properties``` file with username and password for Webapp2/sdw. Substitute your username and password for ```<SDWUSERNAME>``` and ```<SDWPASSWORD>```, respectively.
-```
-        ode.ddsCasUsername=<SDWUSERNAME>
-        ode.ddsCasPassword=<SDWPASSWORD>
-```
+6.	Update the effective ODE ```application.properties``` file with username and password for Webapp2/sdw. Substitute your username and password for ```<SDWUSERNAME>``` and ```<SDWPASSWORD>```, respectively.      
+    `ode.ddsCasUsername=<SDWUSERNAME>`    
+    `ode.ddsCasPassword=<SDWPASSWORD>` 
+7.	Start ODE as normal through steps found in the README    
 8.	Open postman or other RESTful service to send requests to the url for TIM messages(<ode IP address>:8080/tim)
 9.	Create a valid JSON object based off of the Template found in the jpo-ode/data/TIM_Message_Testing_Files folder while referencing the static classes in J2735TravelerInputData class for the required spelling/input fields.
 11.	Copy and paste the JSON object step 9 in body of the HTTP request. 
