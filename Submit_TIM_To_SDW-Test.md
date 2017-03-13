@@ -4,7 +4,7 @@ Successfully submit a TravelerInformation message to the ODE to be sent to the S
 ##Procedure
 1.	Bring up WebApp2 query to see no message exists: https://webapp2.connectedvcs.com/whtools23
 2.	Change system name to sdw
-3.	Update NW and SE Lat/Longs to fit the tim.serviceRegion JSON object you will be submitting ( or larger reagion)
+3.	Update NW and SE Lat/Longs to fit the tim.serviceRegion JSON object you will be submitting ( or larger region)
 4.	Change the encoding type to json
 5.	Submit a query to show that no messages are present
 6.	Start ODE as normal through steps found in the README
