@@ -19,4 +19,4 @@ Successfully submit a TravelerInformation message to the ODE to be sent to the S
 13.	Check back on the console output of the application to see a valid encoded TIM message as well as success message logs from SNMP and SDW.
 14.	Validate the Encoded Tim hex string in the WebApp2 Validator: https://webapp2.connectedvcs.com/validator/
 15.	Query WebApp2/SDW for the message that was sent
-[[imaes/SdwQuery.png]]
+[[images/SdwQuery.png]]
