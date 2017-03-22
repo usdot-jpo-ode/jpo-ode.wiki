@@ -1,4 +1,3 @@
-[In Progress]
 # Goal
 Successfully submit a PDM message to the ODE to be sent to RSU.
 
