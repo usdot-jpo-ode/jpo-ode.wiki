@@ -1,8 +1,8 @@
 [In Progress]
-#Goal
+# Goal
 Successfully submit a PDM message to the ODE to be sent to RSU.
 
-##Procedure
+## Procedure
 1.	Open Postman or other RESTful service to send requests to the url for PDM messages(:8080/pdm)
 2.	Use correct RSU credentials and create a valid JSON object based off of the Template found in the folder: <br>`    
 jpo-ode/data/PDM_Message_Testing_Files/pdm_sample.json`
