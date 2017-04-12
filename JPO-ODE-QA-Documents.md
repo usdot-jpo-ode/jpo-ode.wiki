@@ -1,4 +1,4 @@
-## JPO ODE QA Test Suite
+## JPO ODE Smoke-Test Suite
 
 1. [[Import, Decode, and Deliver BSM Test|Import Decode and Deliver BSM Test]]
 2. [[Manage SNMP Test|Manage SNMP Test]]
