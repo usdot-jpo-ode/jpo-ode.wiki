@@ -8,10 +8,10 @@ This test is the deposit half of the RSE to SDC dialog. In order to demonstrate 
 
 
 1. Open the Warehouse Tools on Samanage
-  i. Navigate to `webapp2.connectedvcs.com` and go to the Warehouse Tools Set
-  ii. Click the SDC Subscription tool at the top
-  iii. Drag the markers into place around your message area
-  iv. Click subscribe at the top
+  1. Navigate to `webapp2.connectedvcs.com` and go to the Warehouse Tools Set
+  2. Click the SDC Subscription tool at the top
+  3. Drag the markers into place around your message area
+  4. Click subscribe at the top
 2. Navigate to the VsdmDepositorTest.java file in the jpo-ode-svcs/ directory in an IDE.
 3. Update the lat/long of the sample VehSitDataMessage object
 4. Run the class as a JUnit test
