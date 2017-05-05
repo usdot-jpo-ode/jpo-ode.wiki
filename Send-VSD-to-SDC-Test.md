@@ -3,13 +3,9 @@
 Submit a Vehicle Situation Data Message to the SDC.
 
 ## VSD Dialog
-1. ODE sends VSD ServiceRequest to SDC.
-2. ODE receives VSD ServiceResponse from SDC.
-3. ODE sends the actual VSD Message to SDC.
-
-ODE -----ServiceRequest-----> SDC
-ODE <----ServiceResponse----- SDC
-ODE --------VsdMessage------> SDC
+1. `ODE -----ServiceRequest-----> SDC` : ODE sends VSD ServiceRequest to SDC.
+2. `ODE <----ServiceResponse----- SDC` : ODE receives VSD ServiceResponse from SDC.
+3. `ODE --------VsdMessage------> SDC` : ODE sends the actual VSD Message to SDC.
 
 ## Procedure
 
@@ -18,17 +14,17 @@ This test deposits VSD from ODE to SDC by following the VSD Dialog. In order to 
 1. Open the Warehouse Tools on Samanage.
 2. Navigate to `webapp2.connectedvcs.com` and go to the Warehouse Tools Set.
 3. Click the SDC Subscription tool at the top.
-4. Set the parameters as shown in the first image below making sure the NW Corner and the SE Corner defines a region which contains the position for the corresponding test VSD message. 
+4. Set the parameters as shown in image 1 below making sure the NW Corner and the SE Corner defines a region which contains the position for the corresponding test VSD message. 
 5. Click the `Connect` button and after connecting, click the `Submit Subscribtion` button to subscribe to SDC.
 6. Navigate to the VsdmDepositor.java file in the jpo-ode-svcs/ directory in an IDE.
 7. Update the lat/lon (`DEFAULT_LAT` and `DEFAULT_LON`) for the test VSD message if needed.
 8. Either build the ode app or run the unit test file named VsdmDepositorSDCTest.java located in the jpo-ode-svcs/ directory independently.
 9. The ODE sends Vsd Message to SDC by following the Vsd Dialog.
 10. Verify the message was received on the SDC Subscription tool.
-11. Verify the VSD message received on SDC is the same using the Message Validator Tool.
+11. Verify the VSD message received on SDC is the same using the Message Validator Tool as shown in image 2 below.
 
-## SDC Subscription Tool
+## Image 1: SDC Subscription Tool
 [[images/VSD_SDC_Subscription.png]]
 
-## Connected Vehicle Message Validator Tool
+## Image 2: Connected Vehicle Message Validator Tool
 [[images/VSD_Msg_Validator.png]]
