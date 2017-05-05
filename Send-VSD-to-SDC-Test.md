@@ -2,19 +2,33 @@
 
 Submit a Vehicle Situation Data Message to the SDC.
 
+## VSD Dialog
+1. ODE sends VSD ServiceRequest to SDC.
+2. ODE receives VSD ServiceResponse from SDC.
+3. ODE sends the actual VSD Message to SDC.
+
+ODE -----ServiceRequest-----> SDC
+ODE <----ServiceResponse----- SDC
+ODE --------VsdMessage------> SDC
+
 ## Procedure
 
-This test is the deposit half of the RSE to SDC dialog. In order to demonstrate this functionality, the deposit is sent as a unit test.
+This test deposits VSD from ODE to SDC by following the VSD Dialog. In order to demonstrate this functionality, the sample VSD message which originates in Wyoming is sent as a unit test. Once ODE-308 is complete, this process will be automated as a service.
 
+1. Open the Warehouse Tools on Samanage.
+2. Navigate to `webapp2.connectedvcs.com` and go to the Warehouse Tools Set.
+3. Click the SDC Subscription tool at the top.
+4. Set the parameters as shown in the first image below making sure the NW Corner and the SE Corner defines a region which contains the position for the corresponding test VSD message. 
+5. Click the `Connect` button and after connecting, click the `Submit Subscribtion` button to subscribe to SDC.
+6. Navigate to the VsdmDepositor.java file in the jpo-ode-svcs/ directory in an IDE.
+7. Update the lat/lon (`DEFAULT_LAT` and `DEFAULT_LON`) for the test VSD message if needed.
+8. Either build the ode app or run the unit test file named VsdmDepositorSDCTest.java located in the jpo-ode-svcs/ directory independently.
+9. The ODE sends Vsd Message to SDC by following the Vsd Dialog.
+10. Verify the message was received on the SDC Subscription tool.
+11. Verify the VSD message received on SDC is the same using the Message Validator Tool.
 
-1. Open the Warehouse Tools on Samanage
-  1. Navigate to `webapp2.connectedvcs.com` and go to the Warehouse Tools Set
-  2. Click the SDC Subscription tool at the top
-  3. Drag the markers into place around your message area
-  4. Click connect and then subscribe to SDC.
-2. Navigate to the VsdmDepositorSDCTest.java file in the jpo-ode-svcs/ directory in an IDE.
-3. Update the lat/long of the sample VehSitDataMessage object
-4. Run the class as a JUnit test
-5. The test will first send a ServiceRequest message, and then the encoded VSDM.
-6. Verify the message was received on the website
-7. Verify the VSD message is the same using the Message Validator Tool.
+## SDC Subscription Tool
+[[images/VSD_SDC_Subscription.png]]
+
+## Connected Vehicle Message Validator Tool
+[[images/VSD_Msg_Validator.png]]
