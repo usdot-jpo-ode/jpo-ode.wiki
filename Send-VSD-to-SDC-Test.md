@@ -16,8 +16,8 @@ This test deposits VSD from ODE to SDC by following the VSD Dialog. In order to 
 3. Click the SDC Subscription tool at the top.
 4. Set the parameters as shown in image 1 below making sure the NW Corner and the SE Corner defines a region which contains the position for the corresponding test VSD message. 
 5. Click the `Connect` button and after connecting, click the `Submit Subscribtion` button to subscribe to SDC.
-6. Navigate to the VsdmDepositorTest.java file in the `jpo-ode-svcs/src/test/java/us/dot/its/jpo/ode/vsdm/` directory in an IDE/text editor.
-7. Update the fields `returnIp` and `returnPort` to where you want to receive the ServiceReponse from SDC. Make sure that the fields `returnPort` and `vsdmSenderPort` have the same port number. Also, make sure that the network firewall allows incoming messages through the UDP port on that ip.
+6. Using an IDE/text editor, open the VsdmDepositorTest.java file located in the `jpo-ode/jpo-ode-svcs/src/test/java/us/dot/its/jpo/ode/vsdm/` directory.
+7. Update the fields `returnIp` and `returnPort` to where you want to receive the ServiceReponse from SDC. Update the value for the field `vsdmSenderPort` to what you are using for `returnPort`. Also, make sure that the network firewall allows incoming messages through the UDP port on that ip.
 8. Update the lat/lon (`DEFAULT_LAT` and `DEFAULT_LON`) for the test VSD message if needed.
 9. Run the unit test file named VsdmDepositorTest.java through command line using the command `mvn -pl jpo-ode-svcs -Dtest=VsdmDepositorTest#testVsdmDepositor test`
 10. The ODE sends Vsd Message to SDC by following the Vsd Dialog.
