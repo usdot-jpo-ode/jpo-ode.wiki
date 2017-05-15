@@ -8,3 +8,7 @@ The goal of this test is to verify that all the BSM data delivered is passed thr
 4. If you are subscribed to the BSM messages, there will be an output of the raw BSM that was submitted.
 5. The message will be filtered by the PPM, and if the file passes, the resulting filtered BSM will be available on the screen.
 6. The output of the filtered parameters will also be available in the PPM console. 
+
+[[images/PPM.png]]
+
+[[images/PPM_console.png]]
