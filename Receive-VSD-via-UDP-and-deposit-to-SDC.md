@@ -24,6 +24,7 @@ This expands on the functionality in <link to other test wiki page>.
 
 This test deposits VSD from ODE to SDC by following the VSD Dialog. In order to demonstrate this functionality, the sample VSD message which originates in Wyoming is sent as a unit test. Once ODE-308 is complete, this process will be automated as a service.
 
+1. Read the VSD deposit test to set up SDC subscription (Send VSD to SDC Test)[https://github.com/usdot-jpo-ode/jpo-ode/wiki/Send-VSD-to-SDC-Test]
 1. Deploy ODE in an IPv6 environment and create a separate IPv6 test instance to emulate an RSE/OBE.
 2. On the RSE emulator instance, obtain a VSDM uper file. 
 ```curl https://raw.githubusercontent.com/usdot-jpo-ode/jpo-ode/ode-308/data/vsdm.uper > vsdm.uper```
