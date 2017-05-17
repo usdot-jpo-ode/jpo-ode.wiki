@@ -4,17 +4,21 @@ This tests the full end-to-end functionality of the VSD SDC depositor feature. A
 
 This expands on the functionality in <link to other test wiki page>.
 
-## VSD Dialog
+## VSD Dialog (production)
 
-1. `RSE -----ServiceRequest-----> ODE -----ServiceRequest----> SDC`
-2. `RSE <----ServiceResponse----- ODE <----ServiceResponse---- SDC` 
-3. `RSE --------VsdMessage------> ODE --------VsdMessage-----> SDC`
-
-``` ```
+- `RSE -----ServiceRequest-----> ODE -----ServiceRequest----> SDC`
+- `RSE <----ServiceResponse----- ODE <----ServiceResponse---- SDC` 
+- `RSE --------VsdMessage------> ODE --------VsdMessage-----> SDC`
 
 1. RSE sends ServiceRequest to ODE, which forwards it to the SDC.
 2. ODE receives ServiceResponse from SDC, and forwards it back to the RSE.
 3. RSE sends VSD to ODE, which forwards it to the SDC.
+
+## VSD Dialog (test)
+
+- `Test Server --------VsdMessage------> ODE --------VsdMessage-----> SDC`
+
+1. Tester sends VSD to ODE, which forwards it to the SDC.
 
 ## Procedure
 
