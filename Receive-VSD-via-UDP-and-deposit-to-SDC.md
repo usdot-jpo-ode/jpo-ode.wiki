@@ -10,7 +10,7 @@ This expands on the functionality in <link to other test wiki page>.
 2. `RSE <----ServiceResponse----- ODE <----ServiceResponse---- SDC` 
 3. `RSE --------VsdMessage------> ODE --------VsdMessage-----> SDC`
 
-``````
+``` ```
 
 1. RSE sends ServiceRequest to ODE, which forwards it to the SDC.
 2. ODE receives ServiceResponse from SDC, and forwards it back to the RSE.
