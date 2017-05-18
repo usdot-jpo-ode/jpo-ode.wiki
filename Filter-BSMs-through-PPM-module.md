@@ -13,7 +13,7 @@ Use the ORNL PPM module to test sanitization of BSMs.
 7. Run `docker-compose up --build -d` to start the containers. Use `docker-compose ps` to ensure all four containers started correctly (status is `Up`).
 8. Run `docker exec -it jpoode_ppm_1 bash` to enter the container. 
 9. Navigate to `/cvdi-stream/docker-test` and then run the ppm script using `./ppm.sh`.
-8. Open the Web UI by navigating to `localhost:8080`. Upload a bsm file that contains records to be filtered.
-9. Verify the module i 
+8. Open the Web UI by navigating to `localhost:8080`. Upload a bsm file that contains records to be filtered. BSMs that have been filtered will appear under the "Filtered BSMs" section.
+9. Return to the console running the ppm shell script and check to see that the script is capturing and filtering BSMs.
 
 Note: if step 7 fails to create the ppm container, run `docker run --rm -v $DOCKER_SHARED_VOLUME:/ppm-data -e DOCKER_HOST_IP=${DOCKER_HOST_IP}  -it jpoode_kafka:latest /bin/bash` 
