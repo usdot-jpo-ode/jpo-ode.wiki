@@ -8,7 +8,9 @@ Use the ORNL PPM module to test sanitization of BSMs.
 2. Clone the PPM repository in the same directory that you cloned the ODE repository so that jpo-ode and jpo-cvdp are both present in the same directory.
 
 ├─── repos
+
     ├───jpo-cvdp
+
     ├───jpo-ode
 
 3. Create another directory (temp_dir) in the same location as the two repos for config file storage. 
