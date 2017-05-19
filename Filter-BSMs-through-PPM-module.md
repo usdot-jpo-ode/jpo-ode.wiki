@@ -11,6 +11,7 @@ Use the ORNL PPM module to test sanitization of BSMs.
 4. Copy a properties file from the `config` directory of jpo-cvdp repository into the temporary directory created above. Rename the properties file `config.properties`
 5. Copy a map file from the `data` directory of jpo-cvdp repository into the temporary repository created in step 3. Rename the map file `road_file.csv`.
 3. At this point you directory structure should look like the following:
+```
 repos _
        |
        jpo-ode
@@ -21,6 +22,7 @@ repos _
                  |
                  config.properties
                  road_file.csv
+```
 6. Open the `config.properties` file step 4 in a text editor and set the property `privacy.filter.geofence.mapfile` to `/ppm_data/road_file.csv`.
 7. AT this point, your 
 7. Set `$DOCKER_HOST_IP` to the address of the Docker engine. [Instructions](https://github.com/usdot-jpo-ode/jpo-ode/blob/develop/docker/README.md#obtaining-docker_host_ip)
