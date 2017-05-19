@@ -20,7 +20,7 @@ This expands on the functionality in [Send VSD to SDC Test](https://github.com/u
 
 1. Tester sends VSD to ODE, which forwards it to the SDC.
 
-## Procedure
+## Approach 1:
 
 This test deposits VSD from ODE to SDC by following the VSD Dialog. In order to demonstrate this functionality, the sample VSD message which originates in Wyoming is sent as a unit test. Once ODE-308 is complete, this process will be automated as a service.
 
@@ -33,3 +33,20 @@ This test deposits VSD from ODE to SDC by following the VSD Dialog. In order to 
 4. Verify the ODE received the message by checking `ode.log`. In the log there should be confirmation of UDP reception as well as a list of JSON BSMs extracted/converted from the VSDM: [Screenshot](screenshot.jpg)
 5. Verify the ODE attempted to send the VSD message to the SDC by checking the logs.
 6. Return up the SDC web tools page and verify the message was deposited.
+
+## Approach 2:
+
+This test deposits VSD from ODE to SDC by following the VSD Dialog. In order to demonstrate this functionality, the sample VSD message which originates in Wyoming is sent as a unit test. Once ODE-308 is complete, this process will be automated as a service.
+
+1. Read the VSD deposit test to set up SDC subscription using the SDC web tools. [Send VSD to SDC Test](https://github.com/usdot-jpo-ode/jpo-ode/wiki/Send-VSD-to-SDC-Test)
+1. Deploy ODE in an IPv6 environment and create a separate IPv6 test instance to emulate an OBU.
+2. On the OBU emulator instance, obtain the `ObuEmulator` folder from:
+```https://github.com/usdot-jpo-ode/jpo-ode/tree/ode-308/data/VSDM_Testing/ObuEmulator```
+3. From within the `ObuEmulator`, run the following commands: 
+```a) Command to compile the java file.```
+```javac -classpath .:commons-codec-1.10.jar VsdDepositorToOde.java```
+```b) Command to run the app that sends VSD dialog to ODE.```
+```java -classpath .:commons-codec-1.10.jar VsdDepositorToOde```
+4. Verify the ODE received the message by checking `ode.log`. In the log there should be confirmation of UDP reception as well as a list of JSON BSMs extracted/converted from the VSDM.
+5. Verify the ODE attempted to send the VSD message to the SDC by checking the logs.
+6. Check the SDC web tools page and verify the message was deposited.
