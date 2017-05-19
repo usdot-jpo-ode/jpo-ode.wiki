@@ -50,3 +50,15 @@ This test deposits VSD from ODE to SDC by following the VSD Dialog. In order to 
 4. Verify the ODE received the message by checking `ode.log`. In the log there should be confirmation of UDP reception as well as a list of JSON BSMs extracted/converted from the VSDM.
 5. Verify the ODE attempted to send the VSD message to the SDC by checking the logs.
 6. Check the SDC web tools page and verify the message was deposited.
+
+## Image 1: SDC Subscription Tool
+[[images/VSD_SDC_Subscription.png]]
+
+## Image 2: Connected Vehicle Message Validator Tool
+[[images/VSD_Msg_Validator.png]]
+
+## Image 3: ODE Logs
+[[images/VSD_Ode_log.png]]
+
+## Image 4: BSM Subscriber Web UI
+[[images/Bsm_Deposit.png]]
