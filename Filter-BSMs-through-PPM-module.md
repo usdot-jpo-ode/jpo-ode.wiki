@@ -8,8 +8,8 @@ Use the ORNL PPM module to test sanitization of BSMs.
 1. Clone and build the ODE into the `repos` as per the instructions in the [README.md](https://github.com/usdot-jpo-ode/jpo-ode/blob/develop/README.md).
 2. Clone the PPM repository into the `repos` directory.
 3. Create a directory in `repos` called ppm_data.
-4. Copy a suitable properties file from the `config` directory of jpo-cvdp repository into the temporary directory created above. For this test, `test.all.on.properties` file was used. Rename the properties file `config.properties`.
-5. Copy a map file from the `data` directory of jpo-cvdp repository into the temporary repository created in step 3. For this test, `I_80.edges` map file was used. Rename the map file `road_file.csv`.
+4. Copy a suitable properties file from the `config` directory of jpo-cvdp repository into the ppm_data directory created above. For this test, `test.all.on.properties` file was used. Rename the properties file `config.properties`.
+5. Copy a map file from the `data` directory of jpo-cvdp repository into the ppm_data directory. For this test, `I_80.edges` map file was used. Rename the map file `road_file.csv`.
 3. At this point you directory structure should look like the following:
 ```
 repos _
