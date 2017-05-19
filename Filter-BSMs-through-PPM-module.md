@@ -30,4 +30,4 @@ repos _
 10. Open the Web UI by navigating to `localhost:8080`. Upload a bsm file that contains records to be filtered. BSMs that have been filtered will appear under the "Filtered BSMs" section.
 11. Return to the console running the ppm shell script and check to see that the script is capturing and filtering BSMs.
 
-Note: if step 8 fails to create the ppm container, run `docker run -v $DOCKER_SHARED_VOLUME:/ppm-data -e DOCKER_HOST_IP=${DOCKER_HOST_IP}  -it jpoode_kafka:latest /bin/bash` and at the shell prompt type docker-test/ppm.sh to see what error is returned tot he console and correct the issue.
+Note: if step 8 fails to create the ppm container, run `docker run -v $DOCKER_SHARED_VOLUME:/ppm-data -e DOCKER_HOST_IP=${DOCKER_HOST_IP}  -it jpoode_kafka:latest /bin/bash` and at the shell prompt type `docker-test/ppm.sh` to see what error is returned tot he console and correct the issue.
