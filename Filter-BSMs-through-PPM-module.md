@@ -24,7 +24,6 @@ repos _
                  road_file.csv
 ```
 6. Open the `config.properties` file step 4 in a text editor and set the property `privacy.filter.geofence.mapfile` to `/ppm_data/road_file.csv`.
-7. AT this point, your 
 7. Set `$DOCKER_HOST_IP` to the address of the Docker engine. [Instructions](https://github.com/usdot-jpo-ode/jpo-ode/blob/develop/docker/README.md#obtaining-docker_host_ip)
 8. Set `$DOCKER_SHARED_VOLUME` to the full path of the directory created in step 3. 
 9. Run `docker-compose up --build -d` to start the containers. Use `docker-compose ps` to ensure all four containers started correctly (status is `Up`).
