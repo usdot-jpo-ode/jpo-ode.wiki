@@ -42,11 +42,11 @@ This test deposits VSD from ODE to SDC by following the VSD Dialog. In order to 
 1. Deploy ODE in an IPv6 environment and create a separate IPv6 test instance to emulate an OBU.
 2. On the OBU emulator instance, obtain the `ObuEmulator` folder from:
 ```https://github.com/usdot-jpo-ode/jpo-ode/tree/ode-308/data/VSDM_Testing/ObuEmulator```
-3. From within the `ObuEmulator`, run the following commands: 
+3. From within the `ObuEmulator`, run the following commands:   
 ```a) Command to compile the java file.```  
-```javac -classpath .:commons-codec-1.10.jar VsdDepositorToOde.java```  
+```    javac -classpath .:commons-codec-1.10.jar VsdDepositorToOde.java```  
 ```b) Command to run the app that sends VSD dialog to ODE.```  
-```java -classpath .:commons-codec-1.10.jar VsdDepositorToOde```  
+```    java -classpath .:commons-codec-1.10.jar VsdDepositorToOde```  
 4. Verify the ODE received the message by checking `ode.log`. In the log there should be confirmation of UDP reception as well as a list of JSON BSMs extracted/converted from the VSDM.
 5. Verify the ODE attempted to send the VSD message to the SDC by checking the logs.
 6. Check the SDC web tools page and verify the message was deposited.
