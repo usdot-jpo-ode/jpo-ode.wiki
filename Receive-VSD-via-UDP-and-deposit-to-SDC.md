@@ -32,9 +32,9 @@ This approach uses a mocked-up Blackbox which sends VSD dialog to ODE which then
 ```    javac -classpath .:commons-codec-1.10.jar VsdDepositorToOde.java```  
 ```b) Command to run the app that sends VSD dialog to ODE.```  
 ```    java -classpath .:commons-codec-1.10.jar VsdDepositorToOde```  
-12. Verify the ODE received the message by checking `ode.log` as shown in Image 3.. In the log there should be confirmation of UDP reception as well as a list of JSON BSMs extracted/converted from the VSDM.
-13. Check the SDC web tools page and verify VSD was deposited as shown in Image 1.
-14. Check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image 4.
+12. Verify the ODE received the message by checking `ode.log` as shown in Image (3). In the log there should be confirmation of UDP reception as well as a list of JSON BSMs extracted/converted from the VSDM.
+13. Check the SDC web tools page and verify VSD was deposited as shown in Image (1).
+14. Check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image (4).
 
 ## Approach 2 (Using Real Blackbox):
 
@@ -47,9 +47,9 @@ This approach uses a real Blackbox which first establishes trust with ODE and on
 5. Run `mvn -DskipTests=true clean package && java -jar jpo-ode-svcs/target/jpo-ode-svcs-0.0.1-SNAPSHOT.jar` to run ODE from a jar file.
 6. Open http://<ode-ip>:8080/ in a browser and click `Connect` button to subscribe to bsm kafka topic.
 7. Start sending VSD dialog from the Blackbox to ODE on corresponding IPV6 and port 46753.
-8. Verify the ODE received the message by checking `ode.log` as shown in Image 3. In the log there should be confirmation of UDP reception as well as a list of JSON BSMs extracted/converted from the VSDM.
-9. Check the SDC web tools page and verify VSD was deposited as shown in Image 1.
-10. Check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image 4.
+8. Verify the ODE received the message by checking `ode.log` as shown in Image (3). In the log there should be confirmation of UDP reception as well as a list of JSON BSMs extracted/converted from the VSDM.
+9. Check the SDC web tools page and verify VSD was deposited as shown in Image (1).
+10. Check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image (4).
 
 ## Image 1: SDC Subscription Tool
 [[images/VSD_SDC_Subscription.png]]
