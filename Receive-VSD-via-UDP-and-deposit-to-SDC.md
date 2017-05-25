@@ -24,9 +24,15 @@ This expands on the functionality in [Send VSD to SDC Test](https://github.com/u
 
 This approach uses a mocked-up Blackbox which sends VSD dialog to ODE which then forwards the dialog to SDC.
 
-1. Read the VSD deposit test to set up SDC subscription using the SDC web tools. [Send VSD to SDC Test](https://github.com/usdot-jpo-ode/jpo-ode/wiki/Send-VSD-to-SDC-Test)
-1. Deploy ODE in an IPv6 environment and create a separate IPv6 test instance to emulate an OBU.
-2. Open http://162.242.218.130:8080/ in a browser and click `Connect` button to subscribe to bsm kafka topic.
+1. Open the Warehouse Tools on Samanage.
+2. Navigate to `webapp2.connectedvcs.com` and go to the Warehouse Tools Set.
+3. Click the SDC Subscription tool at the top.
+4. Set the parameters as shown in image 1 below making sure the NW Corner and the SE Corner defines a region which contains the position for the corresponding test VSD message. The one in the image defines Wyoming region.
+5. Click the `Connect` button and after connecting, click the `Submit Subscribtion` button to subscribe to SDC.
+6. Using an IDE/text editor, open the `application.properties` file located in the `jpo-ode-svcs/src/main/resources/` directory.
+7. Update the fields `returnIp` and `returnPort` to where you want to receive the ServiceReponse from SDC. Use IPv4 for returnIp. Update the value for the field `vsdmSenderPort` to what you are using for `returnPort`. Make sure that the firewall rules allow communication through the UDP ports on that ip.
+1. Deploy ODE in an IPv6 supported instance (Rackspace) and create a separate IPv6 test instance(Rackspace) to emulate an OBU.
+2. Open http://<ode-ip>:8080/ in a browser and click `Connect` button to subscribe to bsm kafka topic.
 3. On the OBU emulator instance, obtain the `ObuEmulator` folder from:
 ```https://github.com/usdot-jpo-ode/jpo-ode/tree/ode-308/data/VSDM_Testing/ObuEmulator```
 4. From within the `ObuEmulator` folder, run the following commands:   
@@ -36,8 +42,8 @@ This approach uses a mocked-up Blackbox which sends VSD dialog to ODE which then
 ```    java -classpath .:commons-codec-1.10.jar VsdDepositorToOde```  
 5. Verify the ODE received the message by checking `ode.log`. In the log there should be confirmation of UDP reception as well as a list of JSON BSMs extracted/converted from the VSDM.
 6. Verify the ODE attempted to send the VSD message to the SDC by checking the logs.
-7. Check the SDC web tools page and verify the message was deposited.
-8. Check the http://162.242.218.130:8080/ to verify that the BSMs have been received.
+7. Check the SDC web tools page and verify VSD was deposited.
+8. Check the http://<ode-ip>:8080/ to verify that the BSMs have been received.
 
 ## Image 1: SDC Subscription Tool
 [[images/VSD_SDC_Subscription.png]]
