@@ -2,7 +2,7 @@
 
 This tests the full end-to-end functionality of the BSM Receiver over UDP. An UPER encoded BSM message will be sent over UDP from an OBU/field device to an instance running the ODE over IPv6. The BSMs are sent directly and does not include trust establishment procedure. Once the ODE receives BSMs, it will publish the BSMs to BSM kafka topics for further processing.
 
-## Approach 1 (Using Mocked-up Blackbox):
+## Approach 1 (Using Mocked-up OBU):
 
 This approach uses a mocked-up OBU which continuously sends BSM to ODE.
 1. Get the latest code for ODE from the corresponding branch in an IPv6 supported environment (e.g. Rackspace instance).
