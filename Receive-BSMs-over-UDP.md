@@ -22,7 +22,7 @@ This approach uses a mocked-up OBU which continuously sends BSM to ODE.
 ```b) command to start the app. The ode is set to listen for bsms on port 46800 by default.```  
 ```    java -classpath .:commons-codec-1.10.jar BsmDepositorToOde <odeIp> <OdePort> <SelfPort>```  
 12. Verify the ODE received the BSMs by checking `ode.log` as shown in Image_1. The logs should show the ode receiving BSMs over udp.
-13. Also, check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image_3.
+13. Also, check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image_2.
 
 ## Approach 2 (Using Real OBU):
 
@@ -31,13 +31,10 @@ This approach uses a real OBU to send multiple BSMS to ODE.
 1. Same as step 1-8 in Approach 1 above.
 2. Start sending BSMs from the Blackbox to ODE on corresponding IPV6 and port(default port is 46800).
 3. Verify the ODE received the BSMs by checking `ode.log` as shown in Image_1. The logs should show the ode receiving BSMs over udp.
-4. Check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image_3.
+4. Check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image_2.
 
 ## Image 1: ODE Logs
-[[images/VSD_Ode_log.png]]
+[[images/ode_bsm_logs.png]]
 
-## Image 2: SDC Subscription Tool
-[[images/VSD_SDC_Subscription.png]]
-
-## Image 3: BSM Subscriber Web UI
+## Image 2: BSM Subscriber Web UI
 [[images/Bsm_Deposit.png]]
