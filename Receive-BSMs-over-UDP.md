@@ -5,35 +5,33 @@ This tests the full end-to-end functionality of the BSM Receiver over UDP. An UP
 ## Approach 1 (Using Mocked-up Blackbox):
 
 This approach uses a mocked-up OBU which continuously sends BSM to ODE.
-
-1. Use an IDE/text editor to open the file `OdeProperties.java` located in the `/jpo-ode-svcs/src/main/java/us/dot/its/jpo/ode/OdeProperties.java`
-2. Update the field `bsmReceiverPort` to where you want to receive BSMs from OBU (Default value is 46800). Make sure that the firewall rules allow communication through that UDP ports on the corresponding machine.
-3. Deploy latest ODE in an IPv6 supported instance (e.g. Rackspace) and create a separate IPv6 test instance(e.g. Rackspace) to emulate an OBU.
-4. Open http://<ode-ip>:8080/ in a browser and click `Connect` button to subscribe to bsm kafka topic.
-5. On the OBU emulator instance, obtain the folder named `bsmDepositorToOde` from:
+1. Get the latest code for ODE from the corresponding branch in an IPv6 supported environment (e.g. Rackspace instance).
+2. Remove the ode portion from docker-compose.yml as ODE will need to be run as a jar file. Running ode inside the docker container caused some issues with retrieving IPV6 address from the packets sent by the Blackbox.
+3. Use an IDE/text editor to open the file `OdeProperties.java` located in the `/jpo-ode-svcs/src/main/java/us/dot/its/jpo/ode/OdeProperties.java`
+4. Update the field `bsmReceiverPort` to where you want to receive BSMs from OBU (Default value is 46800). Make sure that the firewall rules allow communication through that UDP ports on the corresponding machine.
+5. Run the following two commands to start ode app and its corresponding modules. Make sure the ppm module is already setup, otherwise ode may fail to start. If ppm module is not already setup, follow the instructions at ```https://github.com/usdot-jpo-ode/jpo-ode#ppm-module-geofencing-and-filtering```
+6. Run `docker-compose stop && docker-compose rm -f -v && docker-compose up --build -d && docker-compose ps` to run Kafka and ZooKeeper inside docker containers.
+7. Run `mvn -DskipTests=true clean package && java -jar jpo-ode-svcs/target/jpo-ode-svcs-0.0.1-SNAPSHOT.jar` to run ODE from a jar file.
+8. Open http://<ode-ip>:8080/ in a browser and click `Connect` button to subscribe to bsm kafka topic.
+9. Create a separate IPv6 test instance(e.g. Rackspace) to emulate an OBU. If using real OBU to send data, follow the instructions on Approach 2 below.
+10. On the OBU emulator instance, obtain the folder named `bsmDepositorToOde` from:
 ```/jpo-ode-svcs/src/test/java/us/dot/its/jpo/ode/bsm/bsmDepositorToOde```
-6. From within the `bsmDepositorToOde` folder, run the following commands:   
+11. From within the `bsmDepositorToOde` folder, run the following commands:   
 ```a) Command to compile the java file.```  
 ```    javac -classpath .:commons-codec-1.10.jar BsmDepositorToOde.java```  
 ```b) command to start the app. The ode is set to listen for bsms on port 46800 by default.```  
 ```    java -classpath .:commons-codec-1.10.jar BsmDepositorToOde <odeIp> <OdePort> <SelfPort>```  
-7. Verify the ODE received the BSMs by checking `ode.log` as shown in Image_1. The logs should show the ode receiving BSMs over udp.
-8. Also, check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image_3.
+12. Verify the ODE received the BSMs by checking `ode.log` as shown in Image_1. The logs should show the ode receiving BSMs over udp.
+13. Also, check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image_3.
 
 ## Approach 2 (Using Real OBU):
 
-This approach uses a real OBU sends multiple BSMS to ODE.
+This approach uses a real OBU to send multiple BSMS to ODE.
 
-1. Same as step 1-4 in Approach 1 above.
-2. Get the latest code for ODE in an IPv6 supported environment.
-3. Remove the ode portion from docker-compose.yml as ODE will need to be run as a jar file. Running ode inside the docker container caused some issues with retrieving IPV6 address from the packets sent by the Blackbox.
-4. Run `docker-compose stop && docker-compose rm -f -v && docker-compose up --build -d && docker-compose ps` to run Kafka and ZooKeeper inside docker containers.
-5. Run `mvn -DskipTests=true clean package && java -jar jpo-ode-svcs/target/jpo-ode-svcs-0.0.1-SNAPSHOT.jar` to run ODE from a jar file.
-6. Open http://<ode-ip>:8080/ in a browser and click `Connect` button to subscribe to bsm kafka topic.
-7. Start sending VSD dialog from the Blackbox to ODE on corresponding IPV6 and port 46753.
-8. Verify the ODE received the message by checking `ode.log` as shown in Image_1. In the log there should be confirmation of UDP reception as well as a list of JSON BSMs extracted/converted from the VSDM.
-9. Check the SDC web tools page and verify VSD was deposited as shown in Image_2.
-10. Check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image_3.
+1. Same as step 1-8 in Approach 1 above.
+2. Start sending BSMs from the Blackbox to ODE on corresponding IPV6 and port(default port is 46800).
+3. Verify the ODE received the BSMs by checking `ode.log` as shown in Image_1. The logs should show the ode receiving BSMs over udp.
+4. Check the http://<ode-ip>:8080/ to verify that the BSMs have been received as shown in Image_3.
 
 ## Image 1: ODE Logs
 [[images/VSD_Ode_log.png]]
