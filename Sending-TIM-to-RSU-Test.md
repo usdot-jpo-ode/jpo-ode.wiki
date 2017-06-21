@@ -13,9 +13,9 @@ RESPONSE[reqestID=466222981, errorStatus=0, errorIndex=0, VBS[1.0.15628.4.1.4.1.
 
 ### Full pipeline test
 - A JSON containing the minimum required fields for encoding was populated and sent via a POST request to the REST endpoint `/tim`
-[[images/postmansend.png]]
-- The endpoint returned the response from the RSU, showing errorStatus=0 and errorIndex=0, indicating that no errors occurred
 [[images/tim_send_indexupdate.png]]
+- The endpoint returned the response from the RSU, showing errorStatus=0 and errorIndex=0, indicating that no errors occurred
+[[images/postmanreceive.png]]
 - The RSU was then queried with the command-line NET-SNMP command "snmpget", which showed that the encoded TIM had actually been stored on the RSU
 ```
 $ snmpget -v3 -u <user> -a MD5 -A <password> -l authNoPriv <ip> 1.0.15628.4.1.4.1.9.3
