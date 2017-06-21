@@ -23,5 +23,5 @@ $ snmpget -v3 -u <user> -a MD5 -A <password> -l authNoPriv <ip> 1.0.15628.4.1.4.
 iso.0.15628.4.1.4.1.9.3 = Hex-STRING: 00 10 02 40 00 00 00 00 00 00 00 00 00 88 00 00 
 86 00 
 ```
-
-Updated 6/21/17 - added index field into JSON
+---
+- Updated 6/21/17 - added index field into JSON
