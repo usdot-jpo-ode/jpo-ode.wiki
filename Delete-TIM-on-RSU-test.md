@@ -6,7 +6,7 @@ To delete a TIM:
 ![Delete TIM screenshot](images/delete_tim.png)
 
 3. Verify success:
- - `{success:true, "variables": "[1.0.15628.4.1.4.1.11.3 = 6]"}` indicates the message was successfully deleted
- - `{success:false, "error": "No message at index X"}` indicates there was no message to delete
- - `{success:false, "error": "Invalid index -1"}` indicates the index is out-of-bounds [0,99]
- - `{success:false, "error": "Timeout"}` indicates a network error
+ - HTTP 200 `{"deleted_msg":"5"}` indicates the message was successfully deleted
+ - HTTP 400 `No message at index 5` indicates there was no message to delete
+ - HTTP 400 `Invalid index -1` indicates the index is out-of-bounds [0,99]
+ - HTTP 408 `Timeout` indicates a network error
