@@ -21,6 +21,7 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 - [Delete TIM on RSU](Delete-TIM-on-RSU-test)
 - [Sending TIM to RSU](Sending-TIM-to-RSU-Test)
 - [Submit TIM to SDW](Submit_TIM_To_SDW-Test)
+- [Query RSU for set TIMs](Query-RSU-for-set-TIMs)
 
 #### VSD
 
