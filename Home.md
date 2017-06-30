@@ -12,6 +12,9 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 
 ### Categories
 
+#### REST API
+- [Swagger Document](https://usdot-jpo-ode.github.io/)
+
 #### BSM
 - [Import, decode, and deliver BSM](Import-Decode-and-Deliver-BSM-Test)
 - [Receive BSMs over UDP](Receive-BSMs-over-UDP)
