@@ -10,7 +10,45 @@ To modify an existing file, modify the page online or on your local repo and com
 
 If you need to provide supporting files, add the files to the _files_ folder. If you need to provide supporting images, add the images to the _images_ folder. Provide a link to the supporting file or image in your markdown/wiki page. **Note**: To add files or images, you are required to clone the wiki repo. You will not be able to do it online.
 
-Follow the links below to access JPO ODE documentation. 
+### Categories
+
+#### REST API
+- [Swagger Document](https://usdot-jpo-ode.github.io/)
+
+#### BSM
+- [Import, decode, and deliver BSM](Import-Decode-and-Deliver-BSM-Test)
+- [Receive BSMs over UDP](Receive-BSMs-over-UDP)
+
+#### TIM
+
+- [Delete TIM on RSU](Delete-TIM-on-RSU-test)
+- [Sending TIM to RSU](Sending-TIM-to-RSU-Test)
+- [Submit TIM to SDW](Submit_TIM_To_SDW-Test)
+- [Query RSU for set TIMs](Query-RSU-for-set-TIMs)
+
+#### VSD
+
+- [Receive VSD via UDP and deposit to SDC](Receive-VSD-via-UDP-and-deposit-to-SDC)
+
+#### ISD 
+
+- [Receive ISD via UDP and deposit to SDC](Receive-ISD-via-UDP-and-deposit-to-SDC)
+
+#### Event Logger
+
+- [Change log level](Event-Logger-Test)
+
+#### Privacy Module
+
+- [Filter BSMs through PPM module](Filter-BSMs-through-PPM-module)
+- [Geofence Filtering for PPM](Geofence-Filtering-for-PPM)
+
+#### RSU Heartbeat
+
+- [Manage RSU via SNMP](Manage-SNMP-Test)
+
+
+#### Documentation
 
 - [[QA|JPO ODE QA Documents]]
 - [[Helpful Links|USDOT-JPO-ODE]]

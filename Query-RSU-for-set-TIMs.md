@@ -5,5 +5,5 @@ This test demonstrates how to query an RSU for a list of set TIMs:
 ![TIM query example](images/query_tim.png)
 
 3. Verify results:
-- `{"success":"true", "indicies_set":[4, 5]}` successful query with array of existing messages
-- `{"success":"false", "error": "Timeout"}` indicates a network error
+- HTTP 200 `{"indicies_set",[5, 6]}` successful query with array of existing messages
+- HTTP 408 `No response from RSU.` indicates a network error
