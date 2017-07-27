@@ -3,7 +3,7 @@ To upload a signed message, visit the web UI at <ip>:8080 and use the File Uploa
 1. Visit the web UI at <ip>:8080 and use the File Upload widget to import your file.
 2. Upon successful upload and decoding, the JSONified contents will appear on the web UI as in the picture below.
 
-![Signed Message Upload Screenshot](signedMsgUpload.png)
+![Signed Message Upload Screenshot](images/signedMsgUpload.png)
 
 3. Note the new metadata fields in the BSM:
 ```
