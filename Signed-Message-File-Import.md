@@ -1,6 +1,10 @@
 To import a signed message from a file:
 
 1. Visit the web UI at ODE_IP:8080 and use the File Upload widget to import your file.
+
+**Note**
+Uploading a file no longer requires the user to specify header information. The ODE now automatically attempts to detect file type and handle appropriately.
+
 2. Upon successful upload and decoding, the JSONified contents will appear on the web UI as in the picture below.
 
 ![Signed Message Upload Screenshot](images/signedMsgUpload.png)
