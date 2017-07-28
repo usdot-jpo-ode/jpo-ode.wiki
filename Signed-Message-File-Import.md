@@ -1,8 +1,4 @@
-# Importing Signed Messages #
-
-----------
-
-##Setup
+## Setup 
 To set up for receiving signed messages, the following properties or environment variables must be set:
 
 |Environment Variable|ODE Property|Description|
@@ -12,8 +8,8 @@ To set up for receiving signed messages, the following properties or environment
 |ODE_SELF_PRIVATE_KEY_RECONSTRUCTION_FILE_PATH|ode.selfPrivateKeyReconstructionFilePath|path/to/selfPrivateKeyReconstructionFile 
 |ODE_SELF_SIGNING_PRIVATE_KEY_FILE_PATH|ode.selfSigningPrivateKeyFilePath|path/to/selfSigningPrivateKeyFile
 
-##Usage
-Import a signed message from a file such as 
+## Usage
+Import a signed message from a file such as [wsmpforward.coer](https://github.com/usdot-jpo-ode/jpo-ode/blob/ode-314_od-436_merge/data/wsmpforward.coer) found in the repository sample data folder.
 
 1. Visit the web UI at ODE_IP:8080 and use the File Upload widget to import your file.
 **Note:**
