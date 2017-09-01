@@ -9,10 +9,10 @@
 `sudo apt install docker.io`
 
 ### 4. Install docker-compose
-`sudo -i`
-`curl -L https://github.com/docker/compose/releases/download/1.12.0/docker-compose-`uname -s`-`uname -m` > /usr/bin/docker-compose`
-`exit`
-`sudo chmod +x /usr/bin/docker-compose`
+```sudo -i
+curl -L https://github.com/docker/compose/releases/download/1.12.0/docker-compose-`uname -s`-`uname -m` > /usr/bin/docker-compose`
+exit
+sudo chmod +x /usr/bin/docker-compose```
 
 
 ### 5. Install oracle java 8
