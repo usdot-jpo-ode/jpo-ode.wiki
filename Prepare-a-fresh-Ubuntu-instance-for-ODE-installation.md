@@ -1,12 +1,18 @@
 ### 1. Update apt
-`sudo apt update`
+```
+sudo apt update
+```
 
 ### 2. Install Maven and verify version
-`sudo apt install maven`
-`maven -version`
+```
+sudo apt install maven
+maven -version
+```
 
 ### 3. Install docker
-`sudo apt install docker.io`
+```
+sudo apt install docker.io
+```
 
 ### 4. Install docker-compose
 ```
@@ -28,7 +34,9 @@ export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 
 ### 6. Start docker daemon
 #### IMPORTANT! Must logout then log back in before doing this step!
-`sudo service docker restart`
+```
+sudo service docker restart
+```
 
 
 ### 7. From here, follow the ODE install and build instructions in the [README](https://github.com/usdot-jpo-ode/jpo-ode#getting-started).
