@@ -19,6 +19,7 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 - [Import, decode, and deliver BSM](Import-Decode-and-Deliver-BSM-Test)
 - [Receive BSMs over UDP](Receive-BSMs-over-UDP)
 - [Signed Message File Import](Signed-Message-File-Import)
+- [Import RSU log file of BSMs and IEEE metadata](Import-BSMs-from-RSU-log-file)
 
 #### TIM
 
