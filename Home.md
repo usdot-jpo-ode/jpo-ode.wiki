@@ -14,6 +14,7 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 
 #### Installation
 - [Prepare Ubuntu for ODE](Prepare-a-fresh-Ubuntu-instance-for-ODE-installation)
+- [Link-host-directory-to-Docker-directory](Link-host-directory-to-Docker-directory)
 
 #### REST API
 - [Swagger Document](https://usdot-jpo-ode.github.io/)
