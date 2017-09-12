@@ -16,6 +16,13 @@ volumes:
   - ${DOCKER_SHARED_VOLUME}:/host_share
   - <user path>:/home/uploads
 ```
+Example:
+```
+volumes:
+  - ${DOCKER_SHARED_VOLUME}:/host_share
+  - /Users/BobSmith/Documents/jpo-ode/uploads:/home/uploads
+```
+
 3. Run `docker-compose up --build -d` to restart the ODE and supporting containers.
 
 File changes in the user directory will now be mirrored in the Docker container directory.
