@@ -2,6 +2,8 @@
 
 Prepare a fresh Ubuntu instance for running the ODE by installing Maven, Docker, Docker-Compose, and Java 8.
 
+## Procedure
+
 ### 1. Update apt
 ```
 sudo apt update
