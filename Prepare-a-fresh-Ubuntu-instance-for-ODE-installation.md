@@ -39,7 +39,7 @@ export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 
 
 ### 6. Restart Docker Daemon
-#### IMPORTANT! Must logout then log back in before doing this step!
+#### IMPORTANT! Must log out then log back in before doing this step!
 ```
 sudo service docker restart
 ```
