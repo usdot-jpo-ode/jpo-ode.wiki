@@ -10,7 +10,7 @@ Link the uploads directory on the user's computer to the corresponding folder in
 volumes:
   - ${DOCKER_SHARED_VOLUME}:/host_share
 ```
-Add a new line as shown below and replace `<user path>` with the full path to your uploads directory.
+Add a new line as shown below and replace `<user path>` with the full path to your uploads directory. The path to the left of the colon is your user directory, and the path to the right corresponds to the path inside of the Docker container (which will not change).
 ```
 volumes:
   - ${DOCKER_SHARED_VOLUME}:/host_share
