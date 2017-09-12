@@ -4,7 +4,7 @@ Link the uploads directory on the user's computer to the corresponding folder in
 
 ## Procedure
 
-1. Stop and remove any existing containers by running `docker-compose rm -fvs`
+1. Stop and remove any existing containers by running `docker-compose rm -fvs` from the root jpo-ode directory.
 2. Open the `docker-compose.yml` file in the root jpo-ode directory and look for the `volumes:` tag under the ODE container definition that looks like this:
 ```
 volumes:
