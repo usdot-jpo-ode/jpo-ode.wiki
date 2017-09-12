@@ -4,7 +4,7 @@ Link the uploads directory on the user's computer to the corresponding folder in
 
 ## Procedure
 
-1. Stop and remove currently running containers.
+1. Stop and remove any existing containers by running `docker-compose rm -fvs`
 2. Open the `docker-compose.yml` file in the root jpo-ode directory and look for the `volumes:` tag under the ODE container definition that looks like this:
 ```
 volumes:
@@ -16,7 +16,7 @@ volumes:
   - ${DOCKER_SHARED_VOLUME}:/host_share
   - <user path>:/home/uploads
 ```
-3. Run docker-compose commands to start the ODE.
+3. Run `docker-compose up --build -d` to restart the ODE and supporting containers.
 
 File changes in the user directory will now be mirrored in the Docker container directory.
 
