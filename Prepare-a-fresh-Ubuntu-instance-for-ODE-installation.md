@@ -49,5 +49,7 @@ sudo service docker restart
 
 ### 7. From here, follow the ODE install and build instructions in the [README](https://github.com/usdot-jpo-ode/jpo-ode#getting-started).
 
+---
 ## Change history:
-- 9/12/17 Changed docker-compose version to 1.16.1 and minor edits.
+
+- 9/12/17 - Changed docker-compose version to 1.16.1 and minor edits.
