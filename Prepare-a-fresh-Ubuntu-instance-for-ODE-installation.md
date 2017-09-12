@@ -25,7 +25,7 @@ sudo apt install docker.io
 ### 4. Install Docker-Compose
 ```
 sudo -i
-curl -L https://github.com/docker/compose/releases/download/1.12.0/docker-compose-`uname -s`-`uname -m` > /usr/bin/docker-compose`
+curl -L https://github.com/docker/compose/releases/download/1.16.1/docker-compose-`uname -s`-`uname -m` > /usr/bin/docker-compose`
 exit
 sudo chmod +x /usr/bin/docker-compose
 ```
@@ -49,3 +49,5 @@ sudo service docker restart
 
 ### 7. From here, follow the ODE install and build instructions in the [README](https://github.com/usdot-jpo-ode/jpo-ode#getting-started).
 
+## Change history:
+- 9/12/17 Changed docker-compose version to 1.16.1 and minor edits.
