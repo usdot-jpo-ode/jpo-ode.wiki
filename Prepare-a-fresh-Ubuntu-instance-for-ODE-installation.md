@@ -4,6 +4,8 @@ Prepare a fresh Ubuntu instance for running the ODE by installing Maven, Docker,
 
 ## Procedure
 
+Run the following commands, in order.
+
 ### 1. Update apt
 ```
 sudo apt update
