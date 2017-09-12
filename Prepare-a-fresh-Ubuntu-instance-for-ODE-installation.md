@@ -1,3 +1,7 @@
+## Goal
+
+Prepare a fresh Ubuntu instance for running the ODE by installing Maven, Docker, Docker-Compose, and Java 8.
+
 ### 1. Update apt
 ```
 sudo apt update
@@ -9,12 +13,12 @@ sudo apt install maven
 maven -version
 ```
 
-### 3. Install docker
+### 3. Install Docker
 ```
 sudo apt install docker.io
 ```
 
-### 4. Install docker-compose
+### 4. Install Docker-Compose
 ```
 sudo -i
 curl -L https://github.com/docker/compose/releases/download/1.12.0/docker-compose-`uname -s`-`uname -m` > /usr/bin/docker-compose`
@@ -23,7 +27,7 @@ sudo chmod +x /usr/bin/docker-compose
 ```
 
 
-### 5. Install oracle java 8
+### 5. Install Oracle Java 8
 ```
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt update
@@ -32,7 +36,7 @@ export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 ```
 
 
-### 6. Start docker daemon
+### 6. Restart Docker Daemon
 #### IMPORTANT! Must logout then log back in before doing this step!
 ```
 sudo service docker restart
