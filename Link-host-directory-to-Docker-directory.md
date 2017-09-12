@@ -16,9 +16,9 @@ volumes:
 File changes on the user's directory will now be mirrored in the Docker container directory.
 
 
-### Troubleshooting
+
+## Troubleshooting
 - If you are running this on Windows:
--- First enable shared drives in Docker. See this guide:
+  - First enable shared drives in Docker. See this guide:
 https://rominirani.com/docker-on-windows-mounting-host-directories-d96f3f056a2c
--- Run `SET COMPOSE_CONVERT_WINDOWS_PATHS=1` to enable Docker-Compose's feature to convert Windows paths
-- 
+  - Run `SET COMPOSE_CONVERT_WINDOWS_PATHS=1` to enable Docker-Compose's feature to convert Windows paths
