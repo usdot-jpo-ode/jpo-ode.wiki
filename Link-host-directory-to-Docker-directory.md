@@ -4,12 +4,21 @@ Link the uploads directory on the user's computer to the corresponding folder in
 
 ## Procedure
 
-1. Before running the ODE, open the `docker-compose.yml` file and look for the `volumes:` tag under the ODE container definition. 
-2. Add a new line under the `- ${DOCKER_SHARED_VOLUME}:/host_share` line as shown below and replace `<user path>` with the full path to your uploads directory.
+1. Stop and remove currently running containers.
+2. Open the `docker-compose.yml` file in the root jpo-ode directory and look for the `volumes:` tag under the ODE container definition. Add a new line under the `- ${DOCKER_SHARED_VOLUME}:/host_share` line as shown below and replace `<user path>` with the full path to your uploads directory.
 ```
 volumes:
   - ${DOCKER_SHARED_VOLUME}:/host_share
   - <user path>:/home/uploads
 ```
 3. Run docker-compose commands to start the ODE.
-4. File changes on the user's directory will now be mirrored in the Docker container directory.
+
+File changes on the user's directory will now be mirrored in the Docker container directory.
+
+
+### Troubleshooting
+- If you are running this on Windows:
+-- First enable shared drives in Docker. See this guide:
+https://rominirani.com/docker-on-windows-mounting-host-directories-d96f3f056a2c
+-- Run `SET COMPOSE_CONVERT_WINDOWS_PATHS=1` to enable Docker-Compose's feature to convert Windows paths
+- 
