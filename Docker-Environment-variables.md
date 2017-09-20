@@ -34,3 +34,5 @@ The following table list the environment variables used in Docker files and shel
 |RDE_TIM_S3_BUCKET_NAME|RDE TIM S3 depositor bucket name|
 |RDE_TIM_S3_DEPOSIT_KEY|RDE TIM S3 filepath prefix|
 |RDE_TIM_S3_TOPIC|RDE TIM S3 kafka subscription topic|
+
+To be able to change the configuration of the application during runtime, you may store the configuration files in the location specified by the DOCKER_SHARED_VOLUME/config environment variable.
