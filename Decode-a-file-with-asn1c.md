@@ -20,15 +20,17 @@ asn1c -v #verify it installed
 
 For this example you will need `J2735_201603DA.asn` and `SEMI_v2.3.0_070616.asn`
 
+
 #### 3. Generate the C files:
 
 ```
 asn1c -gen-OER -gen-PER -fcompound-names -pdu=BasicSafetyMessage J2735_201603DA.asn SEMI_v2.3.0_070616.asn
 ```
 
-`-gen-OER` generates OER encoder/decoders
-`-gen-PER` generates [U]PER encoder/decoders
-`-fcompound-names` resolves the name conflicts presented by the J2735 schema
+- `-gen-OER` generates OER encoder/decoders
+- `-gen-PER` generates [U]PER encoder/decoders
+- `-fcompound-names` resolves the name conflicts presented by the J2735 schema
+
 
 #### 4. Write a C main method to decode and print using the compiler library:
 
@@ -78,6 +80,7 @@ int main(int ac, char **av) {
   }
 ```
 
+
 #### 5. Fix the include statements to use quotes instead of angle brackets:
 Make a script to replace all `<>` in the C files with `""`:
 
@@ -96,6 +99,7 @@ find ./asn/ \
 #### 6. Use the generated makefile to compile the classes:
 
 `make -f Makefile.am.sample`
+
 
 #### 7. Run the generated program and provide the bsm.uper file as a command line argument
 
