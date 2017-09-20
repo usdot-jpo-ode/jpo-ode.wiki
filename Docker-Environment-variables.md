@@ -2,13 +2,12 @@
 
 The following table list the environment variables used in Docker files and shell scripts to automate the deployment process and customize it for each deployment environment. Setting these environment variables will allow the deployment to take place without any modification to the default configuration files. These variables can be set in the **.env** file within the main jpo-ode directory. Depending on you OS and system preferences the file might be hidden in your file browser or terminal. 
 
-**Many of these fields are private keys so be extremely cautious about pushing this file to public directories.**
-
+**Many of these fields are private keys, so when the .env file is filled out, be extremely cautious about pushing this file to public directories.**
 
 
 |Environment Variable|Description|
 |--------------------|-----------|
-|[DOCKER_HOST_IP](docker/README.md#obtaining-docker_host_ip)      |(Required) The IP address of Docker host machine|
+|[DOCKER_HOST_IP](docker/README.md#obtaining-docker_host_ip)      |(Required) The IP address of Docker host machine which can be found by running "ifconfig". Look for "inet addr:" within "eth0" or "en0" for OSX|
 |DOCKER_SHARED_VOLUME|(Required) The full path of a directory on the host machine to be shared with docker containers.|
 |ODE_DDS_CAS_USERNAME|The username for authenticating the USDOT Situation Data Warehouse WebSocket server |
 |ODE_DDS_CAS_PASSWORD|The password for authenticating the USDOT Situation Data Warehouse WebSocket server |
