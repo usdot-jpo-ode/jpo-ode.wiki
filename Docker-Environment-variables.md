@@ -1,4 +1,11 @@
 # Docker Environment variables
+
+The following table list the environment variables used in Docker files and shell scripts to automate the deployment process and customize it for each deployment environment. Setting these environment variables will allow the deployment to take place without any modification to the default configuration files. These variables can be set in the **.env** file within the main jpo-ode directory. Depending on you OS and system preferences the file might be hidden in your file browser or terminal. 
+
+**Many of these fields are private keys so be extremely cautious about pushing this file to public directories.**
+
+
+
 |Environment Variable|Description|
 |--------------------|-----------|
 |[DOCKER_HOST_IP](docker/README.md#obtaining-docker_host_ip)      |(Required) The IP address of Docker host machine|
