@@ -53,6 +53,9 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 
 - [Manage RSU via SNMP](Manage-SNMP-Test)
 
+#### Example ASN decoding
+
+- [Decode a file with asn1c](Decode-a-file-with-asn1c)
 
 #### Documentation
 
