@@ -36,7 +36,7 @@ asn1c -gen-OER -gen-PER -fcompound-names -pdu=BasicSafetyMessage J2735_201603DA.
 
 Copy and paste the following code into a file such as `main.c`:
 
-```
+```C
 #include <stdio.h>
 #include <sys/types.h>
 #include "BasicSafetyMessage.h" /* Basic safety message J2735 ASN.1 type */
