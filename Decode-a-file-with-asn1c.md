@@ -39,7 +39,7 @@ Copy and paste the following code into a file such as `main.c`:
 ```
 #include <stdio.h>
 #include <sys/types.h>
-#include "BasicSafetyMessage.h" /* Rectangle ASN.1 type */
+#include "BasicSafetyMessage.h" /* Basic safety message J2735 ASN.1 type */
 int main(int ac, char **av) {
   char buf[1024]; /* Temporary buffer */
   asn_dec_rval_t rval; /* Decoder return value */
@@ -67,14 +67,14 @@ int main(int ac, char **av) {
     fprintf(stderr, "%s: Empty or broken\n", filename);
     exit(1);
   }
-  /* Decode the input buffer as Rectangle type */
+  /* Decode the input buffer as basic safety message type */
   rval = per_decode(0, &asn_DEF_BasicSafetyMessage, (void **)&bsm, buf, size);
   if(rval.code != RC_OK) {
     fprintf(stderr, "%s: Broken bsm encoding at byte %ld\n", filename,
       (long)rval.consumed);
       exit(1);
     }
-    /* Print the decoded Rectangle type as XML */
+    /* Print the decoded basic safety message type as XML */
     xer_fprint(stdout, &asn_DEF_BasicSafetyMessage, bsm);
     return 0; /* Decoding finished successfully */
   }
