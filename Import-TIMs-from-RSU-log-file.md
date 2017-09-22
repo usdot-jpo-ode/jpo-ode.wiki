@@ -8,4 +8,4 @@ Parse and decode an RSU log file containing TIMs and IEEE metadata.
 
 2. Verify the messages appear in Kafka
 
-TODO
+TODO - should be completed as part of ODE-459
