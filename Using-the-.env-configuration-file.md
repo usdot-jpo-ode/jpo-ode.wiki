@@ -1,10 +1,15 @@
-# Using the .env configuration file
+## Summary
 
-The ODE application can be configured using shell environment variables. Users can either set these variables locally or edit them in the .env file located in the root jpo-ode directory. Note that variables set locally will override any variables set in the .env file.
+The ODE application can be configured using shell environment variables. Users can either set these variables locally or edit them in the .env file located in the root jpo-ode directory. 
 
-The following table list the environment variables used in Docker files and shell scripts to automate the deployment process and customize it for each deployment environment. Setting these environment variables will allow the deployment to take place without any modification to the default configuration files. These variables can be set in the **.env** file within the main jpo-ode directory. Depending on you OS and system preferences the file might be hidden in your file browser or terminal. 
+### Utilization
 
-**Take care when using source control as these variables contain sensitive information.
+The following table list the environment variables used in Docker files and shell scripts to automate the deployment process and customize it for each deployment environment. Setting these environment variables will allow the deployment to take place without any modification to the default configuration files. The . prefix will make this file hidden on most operating systems.
+
+Notes:
+- Variables set locally will override any variables set in the file
+- The .env file has a *.* prefix that will make it appear hidden on Unix operating systems.
+- *Privacy warning* Take care when using source control as these variables contain sensitive information.
 
 |Environment Variable|Description|
 |--------------------|-----------|
