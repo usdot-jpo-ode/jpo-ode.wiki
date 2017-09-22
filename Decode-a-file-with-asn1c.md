@@ -85,6 +85,8 @@ int main(int ac, char **av) {
 
 
 #### 5. Fix the include statements to use quotes instead of angle brackets:
+**Note**: this step may not be necessary for all compilers.
+
 Make a script to replace the C include statements' `<>` with `""`:
 
 `bracketReplacer.sh`
