@@ -9,7 +9,7 @@ The following table list the environment variables used in Docker files and shel
 Notes:
 - Variables set locally will override any variables set in the file
 - The .env file has a *.* prefix that will make it appear hidden on Unix operating systems.
-- *Privacy warning* Take care when using source control as these variables contain sensitive information.
+- **Privacy warning** Take care when using source control as these variables contain sensitive information.
 
 |Environment Variable|Description|
 |--------------------|-----------|
