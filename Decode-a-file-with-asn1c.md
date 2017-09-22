@@ -1,5 +1,5 @@
 ## Goal
-Using the asn1c library, decode an UPER encoded BasicSafetyMessage file. 
+Using the [asn1c library](https://github.com/vlm/asn1c), decode an UPER encoded BasicSafetyMessage file. 
 
 
 ## Procedure
@@ -35,6 +35,9 @@ asn1c -gen-OER -gen-PER -fcompound-names -pdu=BasicSafetyMessage J2735_201603DA.
 #### 4. Write a C main method to decode and print using the compiler library:
 
 Copy and paste the following code into a file such as `main.c`:
+
+Note that this program was taken from the sample decoder file in Lev Walkin's [user guide](https://github.com/vlm/asn1c/blob/master/doc/asn1c-usage.pdf).
+
 
 ```C
 #include <stdio.h>
