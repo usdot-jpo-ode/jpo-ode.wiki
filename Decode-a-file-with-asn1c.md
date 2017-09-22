@@ -1,5 +1,5 @@
 ## Goal
-Using the [asn1c library](https://github.com/vlm/asn1c), decode an UPER encoded BasicSafetyMessage file. 
+Using the [asn1c compiler tool](https://github.com/vlm/asn1c), decode an UPER encoded BasicSafetyMessage file. 
 
 
 ## Procedure
