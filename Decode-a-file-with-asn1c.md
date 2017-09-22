@@ -96,7 +96,7 @@ find ./asn/ \
     sed -i '/^#include[[:blank:]]/ s/<\([^>]*\)>/"\1"/g' "{}" \
  \;
 ```
-(This script will not work on OSX unless you have installed the `gnu-sed`) 
+(This script will not work on OSX unless you have installed the `gnu-sed` tool) 
 
 
 #### 6. Use the generated makefile to compile the classes:
