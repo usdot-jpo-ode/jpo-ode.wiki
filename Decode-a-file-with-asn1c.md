@@ -5,7 +5,7 @@ Using the asn1c library, decode an UPER encoded BasicSafetyMessage file.
 ## Procedure
 
 #### 1. Install asn1c 
-```
+```bash
 git clone https://github.com/vlm/asn1c.git
 test -f configure || autoreconf -iv
 ./configure
@@ -23,7 +23,7 @@ For this example you will need `J2735_201603DA.asn` and `SEMI_v2.3.0_070616.asn`
 
 #### 3. Generate the C files:
 
-```
+```bash
 asn1c -gen-OER -gen-PER -fcompound-names -pdu=BasicSafetyMessage J2735_201603DA.asn SEMI_v2.3.0_070616.asn
 ```
 
@@ -85,7 +85,7 @@ int main(int ac, char **av) {
 Make a script to replace all `<>` in the C files with `""`:
 
 `bracketReplacer.sh`
-```
+```bash
 #/bin/bash
 find ./asn/ \
  -name '*.[ch]' \
@@ -106,7 +106,7 @@ find ./asn/ \
 `./progname bsm.uper`
 
 If it works, the BSM will be decoded and printed to standard out in XML format:
-```
+```xml
 <BasicSafetyMessage>
     <coreData>
         <msgCnt>102</msgCnt>
