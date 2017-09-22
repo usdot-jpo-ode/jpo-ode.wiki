@@ -53,13 +53,13 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 - [Filter BSMs through PPM module](Filter-BSMs-through-PPM-module)
 - [Geofence Filtering for PPM](Geofence-Filtering-for-PPM)
 
+#### Decoding a BSM using the open-source ASN1c compiler
+
+- [Decode a file with asn1c](Decode-a-file-with-asn1c)
+
 #### RSU Heartbeat
 
 - [Manage RSU via SNMP](Manage-SNMP-Test)
-
-#### Example ASN decoding
-
-- [Decode a file with asn1c](Decode-a-file-with-asn1c)
 
 #### Documentation
 
