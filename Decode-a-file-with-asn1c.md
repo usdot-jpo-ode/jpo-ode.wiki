@@ -7,6 +7,7 @@ Using the [asn1c compiler tool](https://github.com/vlm/asn1c), decode an UPER en
 #### 1. Install asn1c 
 ```bash
 git clone https://github.com/vlm/asn1c.git
+cd asn1c
 test -f configure || autoreconf -iv
 ./configure
 make
