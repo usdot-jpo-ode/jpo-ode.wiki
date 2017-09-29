@@ -44,7 +44,7 @@ If you get a permissions error, rerun the command with `sudo` in front.
 
 `sudo service docker restart`
 
-Running `docker-compose up --build -d` should now create and the containers without any build issues.
+Running `docker-compose up --build -d` should now create and start the containers without any build issues.
 
 ___
 
