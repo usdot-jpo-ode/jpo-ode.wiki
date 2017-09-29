@@ -34,9 +34,9 @@ Create a new `daemon.json` file in your `/etc/docker` directory containing the f
 {"dns": ["192.168.1.1", "8.8.8.8"]}
 ```
 
-A simple way to create this file is to run a command like this (note the backslash escape characters before the quotes):
+A simple way to create this file is to run a command like this:
 
-`echo {\"dns\": [\"192.168.1.1\", \"8.8.8.8\"]} > /etc/docker/daemon.json`
+`echo '{"dns": ["192.168.1.1", "8.8.8.8"]}' > /etc/docker/daemon.json`
 
 If you get a permissions error, rerun the command with `sudo` in front.
 
