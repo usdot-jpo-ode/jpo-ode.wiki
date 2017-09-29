@@ -34,7 +34,7 @@ Create a new `daemon.json` file in your Ubuntu /etc/docker directory containing 
 {"dns": ["192.168.1.1", "8.8.8.8"]}
 ```
 
-A simple way to create this file is to run a command like this:
+A simple way to create this file is to run a command like this (note the forward-slash escape characters before the quotes):
 
 `echo {\"dns\": [\"192.168.1.1\", \"8.8.8.8\"]} > /etc/docker/daemon.json`
 
