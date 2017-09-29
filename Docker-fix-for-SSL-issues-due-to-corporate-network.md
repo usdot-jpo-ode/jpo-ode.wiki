@@ -48,4 +48,6 @@ Running `docker-compose up --build -d` should now create and the containers with
 
 ___
 
+## Reference
+
 Reference: https://robinwinslow.uk/2016/06/23/fix-docker-networking-dns/
