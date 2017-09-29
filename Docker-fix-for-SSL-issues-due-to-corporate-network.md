@@ -28,13 +28,13 @@ Note the address that appears (192.168.1.1 in this case).
 
 ### 2. Tell Docker where to look for DNS server.
 
-Create a new `daemon.json` file in your Ubuntu /etc/docker directory containing the following info. Replace the 192.168.1.1 with the address found in step 1. The 8.8.8.8 address should not be changed, this is the default Docker DNS address.
+Create a new `daemon.json` file in your `/etc/docker` directory containing the following info. Replace the 192.168.1.1 with the address found in step 1. The 8.8.8.8 address should not be changed, this is the default Docker DNS address.
  
 ```json
 {"dns": ["192.168.1.1", "8.8.8.8"]}
 ```
 
-A simple way to create this file is to run a command like this (note the forward-slash escape characters before the quotes):
+A simple way to create this file is to run a command like this (note the backslash escape characters before the quotes):
 
 `echo {\"dns\": [\"192.168.1.1\", \"8.8.8.8\"]} > /etc/docker/daemon.json`
 
