@@ -12,13 +12,24 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 
 ### Categories
 
+#### Installation/Configuration
+- [Prepare Ubuntu for ODE](Prepare-a-fresh-Ubuntu-instance-for-ODE-installation)
+- [Link host directory to Docker directory](Link-host-directory-to-Docker-directory)
+- [Using the .env configuration file](Using-the-.env-configuration-file)
+- [Docker fix for SSL issues due to corporate network](Docker-fix-for-SSL-issues-due-to-corporate-network)
+
 #### REST API
 - [Swagger Document](https://usdot-jpo-ode.github.io/)
+
+#### Log Files
+- [Import RSU log file of BSMs and IEEE metadata](Import-BSMs-from-RSU-log-file)
+- [Import RSU log file of TIMs and IEEE metadata](Import-TIMs-from-RSU-log-file)
+
 
 #### BSM
 - [Import, decode, and deliver BSM](Import-Decode-and-Deliver-BSM-Test)
 - [Receive BSMs over UDP](Receive-BSMs-over-UDP)
-
+- [Signed Message File Import](Signed-Message-File-Import)
 #### TIM
 
 - [Delete TIM on RSU](Delete-TIM-on-RSU-test)
@@ -43,10 +54,13 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 - [Filter BSMs through PPM module](Filter-BSMs-through-PPM-module)
 - [Geofence Filtering for PPM](Geofence-Filtering-for-PPM)
 
+#### Decoding a BSM using the open-source ASN1c compiler
+
+- [Decode a file with asn1c](Decode-a-file-with-asn1c)
+
 #### RSU Heartbeat
 
 - [Manage RSU via SNMP](Manage-SNMP-Test)
-
 
 #### Documentation
 
