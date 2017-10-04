@@ -13,7 +13,7 @@ Notes:
 
 |Environment Variable|Description|
 |--------------------|-----------|
-|[DOCKER_HOST_IP](docker/README.md#obtaining-docker_host_ip)      |(Required) The IP address of Docker host machine which can be found by running "ifconfig". Look for "inet addr:" within "eth0" or "en0" for OSX|
+|[DOCKER_HOST_IP](Docker-management#obtaining-docker_host_ip#obtaining-docker_host_ip)      |(Required) The IP address of Docker host machine which can be found by running "ifconfig". Look for "inet addr:" within "eth0" or "en0" for OSX|
 |DOCKER_SHARED_VOLUME|(Required) The full path of a directory on the host machine to be shared with docker containers.|
 |ODE_DDS_CAS_USERNAME|The username for authenticating the USDOT Situation Data Warehouse WebSocket server |
 |ODE_DDS_CAS_PASSWORD|The password for authenticating the USDOT Situation Data Warehouse WebSocket server |
