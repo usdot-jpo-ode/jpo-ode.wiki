@@ -27,6 +27,14 @@
   2. Look for "inet addr:" under the desired network interface - generally "eth0" for Linux and "en0" for OSX
   3. Copy that IP address and then run command `export DOCKER_HOST_IP=<addr>`
   
+ ### Creating a DOCKER_SHARED_VOLUME
+  1. Create a new directory somewhere on your machine, and note the full path
+    `mkdir mySharedVolume`
+    `cd mySharedVolume`
+    `echo $PWD` <-- this will report the full path of your shared volume
+
+  2. Set the DOCKER_SHARED_VOLUME variable to that full path in the [environment file](Using-the-.env-configuration-file) or locally by `export DOCKER_SHARED_VOLUME=$PWD`
+
  ### Resolve Git SSL issues by disabling SSL verification
    - `export GIT_SSL_NO_VERIFY=1`
  ### Docker commands
