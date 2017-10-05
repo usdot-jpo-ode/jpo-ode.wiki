@@ -1,6 +1,6 @@
 ### Summary
 
-The ODE application can be configured using shell environment variables. Users can either set these variables locally or edit them in the .env file located in the root jpo-ode directory. 
+The ODE application can be configured using shell environment variables. Users can either set these variables locally or edit them in the *.env* file located in the root jpo-ode directory. 
 
 ### Utilization
 
