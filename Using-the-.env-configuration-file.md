@@ -4,11 +4,11 @@ The ODE application can be configured using shell environment variables. Users c
 
 ### Utilization
 
-The following table list the environment variables used in Docker files and shell scripts to automate the deployment process and customize it for each deployment environment. Setting these environment variables will allow the deployment to take place without any modification to the default configuration files. The . prefix will make this file hidden on most operating systems.
+The following table list the environment variables used in Docker files and shell scripts to automate the deployment process and customize it for each deployment environment. Setting these environment variables will allow the deployment to take place without any modification to the default configuration files.
 
 Notes:
 - Variables set locally will override any variables set in the file
-- The .env file has a *.* prefix that will make it appear hidden on Unix operating systems.
+- The dot prefix on the *.env* filename will make it appear hidden on Unix operating systems. You can view hidden files using `ls -la`.
 - **Privacy note:** take care when using source control as these variables contain sensitive information.
 
 |Environment Variable|Description|
