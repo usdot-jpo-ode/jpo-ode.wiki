@@ -4,10 +4,11 @@ Run the ODE using the ASN codec module and decode BSMs and TIMs from RSU log fil
 
 ## Procedure
 
-### 1. Create a new directory.
+### 1. Create and move to a new directory.
 
 ```bash
-mkdir newDirectory
+mkdir myNewDirectory
+cd myNewDirectory
 ```
 
 ### 2. Recursively clone branch ode-587 (TODO - this will become develop) 
