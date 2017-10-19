@@ -33,6 +33,13 @@ ADM_CONFIG_FILE=adm.properties
 
 AEM_CONFIG_FILE=aem.properties
 
+### 5. Edit metadata.broker.list value
+
+Open up adm.properties and change `metadata.broker.list` to your DOCKER_HOST_IP address followed by :9092. For example:
+`metadata.broker.list=192.168.1.11:9092`
+
+Repeat for aem.properties
+
 ### 5. Build everything
 
 ```bash
