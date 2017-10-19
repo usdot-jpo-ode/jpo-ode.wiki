@@ -34,7 +34,7 @@ cd jpo-ode
 
 DOCKER_SHARED_VOLUME= &lt; path to jpo-ode directory &gt;
 
-DOCKER_HOST_IP= &lt; local ip address of the host machine &gt;
+(DOCKER_HOST_IP)[https://github.com/usdot-jpo-ode/jpo-ode/wiki/Docker-management#obtaining-docker_host_ip]= &lt; local ip address of the host machine &gt;
 
 ADM_CONFIG_FILE=adm.properties
 
