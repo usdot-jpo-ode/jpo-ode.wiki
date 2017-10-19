@@ -32,8 +32,11 @@ cd jpo-ode
 ### 5. Set environment variables (either locally using export VAR= or in the _.env_ file)
 
 DOCKER_SHARED_VOLUME=<path to jpo-ode directory>
+
 DOCKER_HOST_IP=<local ip address of the host machine>
+
 ADM_CONFIG_FILE=adm.properties
+
 AEM_CONFIG_FILE=aem.properties
 
 ### 6. Build everything
