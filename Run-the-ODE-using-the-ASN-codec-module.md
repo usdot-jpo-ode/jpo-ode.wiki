@@ -40,7 +40,7 @@ Open up adm.properties and change `metadata.broker.list` to your DOCKER_HOST_IP 
 
 Repeat for aem.properties
 
-### 5. Build everything
+### 6. Build everything
 
 ```bash
 docker-compose rm -fvs
@@ -60,7 +60,7 @@ jpoode_ode_1               /bin/sh -c bash -c 'start- ...   Up       0.0.0.0:467
 jpoode_zookeeper_1         /bin/sh -c /usr/sbin/sshd  ...   Up       0.0.0.0:2181->2181/tcp, 22/tcp, 2888/tcp, 3888/tcp
 ```
 
-### 6. Navigate to the web UI at localhost:8080 and upload a file
+### 7. Navigate to the web UI at localhost:8080 and upload a file
 
 After files are uploaded, you will see them appear in the relevant UI section.
 
