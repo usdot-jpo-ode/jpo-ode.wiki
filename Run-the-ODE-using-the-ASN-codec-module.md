@@ -17,20 +17,13 @@ cd myNewDirectory
 git clone --recurse-submodules  -b ode-587 https://github.com/usdot-jpo-ode/jpo-ode.git
 ```
 
-### 3. Clone privacy module and s3 depositor alongside jpo-ode
-
-```bash
-git clone https://github.com/usdot-jpo-ode/jpo-cvdp.git
-git clone https://github.com/usdot-jpo-ode/jpo-s3-deposit.git
-```
-
-### 4. Move to the jpo-ode directory
+### 3. Move to the jpo-ode directory
 
 ```bash
 cd jpo-ode
 ```
 
-### 5. Set environment variables (either locally using export VAR= or in the _.env_ file)
+### 4. Set environment variables (either locally using export VAR= or in the _.env_ file)
 
 DOCKER_SHARED_VOLUME= &lt; path to jpo-ode directory &gt;
 
@@ -40,7 +33,7 @@ ADM_CONFIG_FILE=adm.properties
 
 AEM_CONFIG_FILE=aem.properties
 
-### 6. Build everything
+### 5. Build everything
 
 ```bash
 docker-compose rm -fvs
@@ -60,7 +53,7 @@ jpoode_ode_1               /bin/sh -c bash -c 'start- ...   Up       0.0.0.0:467
 jpoode_zookeeper_1         /bin/sh -c /usr/sbin/sshd  ...   Up       0.0.0.0:2181->2181/tcp, 22/tcp, 2888/tcp, 3888/tcp
 ```
 
-### 7. Navigate to the web UI at localhost:8080 and upload a file
+### 6. Navigate to the web UI at localhost:8080 and upload a file
 
 After files are uploaded, you will see them appear in the relevant UI section.
 
