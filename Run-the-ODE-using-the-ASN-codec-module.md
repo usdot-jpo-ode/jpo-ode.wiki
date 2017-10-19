@@ -1,0 +1,62 @@
+## Goal
+
+Run the ODE using the ASN codec module and decode BSMs and TIMs from RSU log files.
+
+## Procedure
+
+### 1. Create a new directory.
+
+```bash
+mkdir newDirectory
+```
+
+### 2. Recursively clone branch ode-587 (TODO - this will become develop) 
+
+```bash
+git clone --recurse-submodules  -b ode-587 https://github.com/usdot-jpo-ode/jpo-ode.git
+```
+
+### 3. Clone privacy module and s3 depositor alongside jpo-ode
+
+```bash
+git clone https://github.com/usdot-jpo-ode/jpo-cvdp.git
+git clone https://github.com/usdot-jpo-ode/jpo-s3-deposit.git
+```
+
+### 4. Move to the jpo-ode directory
+
+```bash
+cd jpo-ode
+```
+
+### 5. Set environment variables (either locally using export VAR= or in the _.env_ file)
+
+DOCKER_SHARED_VOLUME=<path to jpo-ode directory>
+DOCKER_HOST_IP=<local ip address of the host machine>
+ADM_CONFIG_FILE=adm.properties
+AEM_CONFIG_FILE=aem.properties
+
+### 6. Build everything
+
+```bash
+docker-compose rm -fvs
+mvn clean install -DskipTests
+docker-compose up --build -d
+docker-compose ps
+```
+
+You should see _at least_ the following containers with status "Up":
+
+```
+jpoode_adm_1               /bin/sh -c bash -c '/home/ ...   Up
+jpoode_aem_1               /bin/sh -c bash -c '/home/ ...   Up
+jpoode_kafka_1             start-kafka.sh                   Up       0.0.0.0:9092->9092/tcp
+jpoode_ode_1               /bin/sh -c bash -c 'start- ...   Up       0.0.0.0:46753->46753/udp, 0.0.0.0:46800->46800/udp, 0.0.0.0:5555->5555/udp, 0.0.0.0:6666->6666/udp, 0.0.0.0:8080->8080/tcp,
+                                                                     0.0.0.0:9090->9090/tcp
+jpoode_zookeeper_1         /bin/sh -c /usr/sbin/sshd  ...   Up       0.0.0.0:2181->2181/tcp, 22/tcp, 2888/tcp, 3888/tcp
+```
+
+### 7. Navigate to the web UI at localhost:8080 and upload a file
+
+After files are uploaded, you will see them appear in the relevant UI section.
+
