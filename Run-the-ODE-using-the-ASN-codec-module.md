@@ -29,10 +29,6 @@ DOCKER_SHARED_VOLUME= &lt; path to jpo-ode directory &gt;
 
 [DOCKER_HOST_IP](https://github.com/usdot-jpo-ode/jpo-ode/wiki/Docker-management#obtaining-docker_host_ip)= &lt; local ip address of the host machine &gt;
 
-ADM_CONFIG_FILE=adm.properties
-
-AEM_CONFIG_FILE=aem.properties
-
 ### 5. Edit metadata.broker.list value
 
 Open up adm.properties and change `metadata.broker.list` to your DOCKER_HOST_IP address followed by :9092. For example:
@@ -64,3 +60,4 @@ jpoode_zookeeper_1         /bin/sh -c /usr/sbin/sshd  ...   Up       0.0.0.0:218
 
 After files are uploaded, you will see them appear in the relevant UI section.
 
+You may also post a TIM REST call to broadcast TIM message to RSUs and deposit it to SDW.
