@@ -36,7 +36,10 @@ Open up adm.properties and change `metadata.broker.list` to your DOCKER_HOST_IP 
 
 Repeat for aem.properties
 
-### 6. Build everything
+### 6. Add J2735 schema file
+Copy your copy of the J2736 schema spec to `jpo-ode/asn1_codec/asn1c_combined` directory and name it `J2735_201603DA.ASN`
+
+### 7. Build everything
 
 ```bash
 docker-compose rm -fvs
@@ -56,7 +59,7 @@ jpoode_ode_1               /bin/sh -c bash -c 'start- ...   Up       0.0.0.0:467
 jpoode_zookeeper_1         /bin/sh -c /usr/sbin/sshd  ...   Up       0.0.0.0:2181->2181/tcp, 22/tcp, 2888/tcp, 3888/tcp
 ```
 
-### 7. Navigate to the web UI at localhost:8080 and upload a file
+### 8. Navigate to the web UI at localhost:8080 and upload a file
 
 After files are uploaded, you will see them appear in the relevant UI section.
 
