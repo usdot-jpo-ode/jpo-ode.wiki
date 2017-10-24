@@ -14,7 +14,7 @@ cd myNewDirectory
 ### 2. Recursively clone branch ode-587 (TODO - this will become develop) 
 
 ```bash
-git clone --recurse-submodules  -b ode-587 https://github.com/usdot-jpo-ode/jpo-ode.git
+git clone --recurse-submodules https://github.com/usdot-jpo-ode/jpo-ode.git
 ```
 
 ### 3. Move to the jpo-ode directory
