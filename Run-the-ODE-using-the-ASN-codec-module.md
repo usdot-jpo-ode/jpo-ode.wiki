@@ -25,9 +25,10 @@ cd jpo-ode
 
 ### 4. Set environment variables (either locally using export VAR= or in the _.env_ file)
 
-DOCKER_SHARED_VOLUME= &lt; path to jpo-ode directory &gt;
+`DOCKER_SHARED_VOLUME`= &lt; path to jpo-ode directory &gt;
+Note: `DOCKER_SHARED_VOLUME` must be in Linux format. If you are running on a Windows machine, valid Linux format would be `/C/Users/username/jpo-ode`.
 
-[DOCKER_HOST_IP](https://github.com/usdot-jpo-ode/jpo-ode/wiki/Docker-management#obtaining-docker_host_ip)= &lt; local ip address of the host machine &gt;
+[`DOCKER_HOST_IP`](https://github.com/usdot-jpo-ode/jpo-ode/wiki/Docker-management#obtaining-docker_host_ip)= &lt; local ip address of the host machine &gt;
 
 ### 5. Edit metadata.broker.list value
 
