@@ -44,6 +44,13 @@ Copy your copy of the J2736 schema spec to `jpo-ode/asn1_codec/asn1c_combined` d
 
 ```bash
 docker-compose rm -fvs
+
+# Build s3-depositor
+cd jpo-s3-deposit
+mvn clean compile assembly:single install
+
+# Build ODE
+cd ../
 mvn clean install -DskipTests
 docker-compose up --build -d
 docker-compose ps
