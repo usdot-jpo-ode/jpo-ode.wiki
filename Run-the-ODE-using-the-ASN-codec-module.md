@@ -52,6 +52,7 @@ mvn clean compile assembly:single install
 # Build ODE
 cd ../
 mvn clean install -DskipTests
+
 docker-compose up --build -d
 docker-compose ps
 ```
