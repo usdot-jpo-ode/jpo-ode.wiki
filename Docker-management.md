@@ -34,6 +34,8 @@ mkdir mySharedVolume
 cd mySharedVolume
 echo $PWD ### this will report the full path of your shared volume
 ```
+Note: `DOCKER_SHARED_VOLUME` must be in Linux format. If you are running on a Windows machine, valid Linux format would be something like: `/C/mySharedVolume` if `mySharedVolume` were to be created on the root of your `C Drive`.
+
 2. Set the DOCKER_SHARED_VOLUME variable to that full path in the [environment file](Using-the-.env-configuration-file) or locally by `export DOCKER_SHARED_VOLUME=$PWD`
 
  ### Resolve Git SSL issues by disabling SSL verification
