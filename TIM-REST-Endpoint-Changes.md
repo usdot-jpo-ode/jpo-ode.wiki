@@ -40,3 +40,5 @@ Note that `msgId now encapsulates either `roadSignID` or `furtherInfoID`. These 
           guide,            -- "G" Guide signs
           rec               -- Recreation and Cultural Interest
 ```
+
+see `jpo-ode/data/TIM_Message_Testing_Files` folder for sample test JSON data to be used in the REST endpoint.
