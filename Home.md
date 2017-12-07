@@ -37,6 +37,7 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 - [Sending TIM to RSU](Sending-TIM-to-RSU-Test)
 - [Submit TIM to SDW](Submit_TIM_To_SDW-Test)
 - [Query RSU for set TIMs](Query-RSU-for-set-TIMs)
+- [TIM REST endpoint changes](TIM-REST-Endpoint-Changes)
 
 #### VSD
 
