@@ -5,11 +5,9 @@ The changes documented in this wiki page were prompted by the following Jira tic
 
 These changes are are prompted by `schemaVersion=4`
 ## ODE-689: .h files from Lear needs to be updated
-Lear had a problem in the previous .h file that defines the log file record structures and valid values. The change is how messages are validated for signatures. Previously `success` was defined as `1` and `failure` as `0`. Now, `0` represents `validSignature` and `1` represents a status code indicating why the signature validation failed.
+Lear documentation had an error regarding the `securityResultCode` in their previous .h file that defines the log file record structures and valid values. The change is how messages are validated for signatures. Previously `success` was defined as `1` and `failure` as `0`. Now, `0` represents `success` and any other non-zero value represents a status code indicating why the signature validation failed. It is assumed that the `validSignature` parameter is populated with value from `securityResultCode` enum. 
 
-According to Lear, the OBU device manufacturer, verification status is no longer a boolean flag indicating success or failure of signature validation as previously reported. In fact, value of 0 represents success and a non-zero value represents an error code while previously success was defined as 1, and failure as 0. 
-
-To address this change and report complete information to the end user, the existing `validSignature` `boolean` field in the ODE metadata was replaced with a new `securityResultCode` `integer` field. The valid values for `securityResultCode` are as follows:
+To address this change and report complete information to the end user, the existing `validSignature` `boolean` field in the ODE metadata was replaced with a new `securityResultCode` enum field that would translate to a string value when converted to JSON. The valid values for `securityResultCode` are as follows. 
 
 ```
     success = 0,
@@ -49,12 +47,20 @@ To address this change and report complete information to the end user, the exis
     spduRelevanceReplayedSpdu = 34,
     spduCertificateExpired = 35
 ```
-After this change, all archived records containing the `validSignature= true` must be updated to include a new field `securityResultCode = unknown` and all records with `validSignature = false` to `securityResultCode = success`. 
+Since the new .h file does not specify any value for `1`, we use that ordinal value to specify `unknown` security status. Upon this change, all archived records containing the `validSignature= true` must be updated to include a new field `securityResultCode = unknown` and all records with `validSignature = false` to be translated into `securityResultCode = success`. 
  
 ## ODE-690: Incorrect BSM transmit validation signature
-On BSM transmit records, Lear does not include verification status (you will see this in the  _bsmTxRecord of the .h file).  ODE previously handled this missing information as valid signature and set the `validSignature` to true. The new requirement is to treat missing `validSignature`as an unknown value in the `securityStatusCode`, i.e. value of 1. Therefore, all records BSM Transmit records that contain `validSignature= true` must be changed to `securityResultCode = unknown` and `validSignature` field removed entirely from those records.
+On BSM transmit records, Lear does not include verification status (you will see this in the  _bsmTxRecord of the .h file).  ODE previously handled this missing information as valid signature and set the `validSignature = true`. The new requirement is to treat missing `validSignature`as an `unknown` value in the `securityStatusCode`, i.e. value of 1. Therefore, all BSM Transmit records that contain `validSignature = true` must be changed to `securityResultCode = unknown` and `validSignature` field removed entirely from those records.
 
 ## ODE-685: Adding fields for host and remote vehicles for BSMs
-The BSM TX and BSM RX records have a value for the host vehicle (EV or 0) and for a remote vehicle (RV or 1) in the direction field. These values must be propagated to the ODE metadata so that the EV and RV records can be differentiated by applications that need it.
+BSM TX and BSM RX records have a value for the host vehicle (EV or 0) and for a remote vehicle (RV or 1) in the direction field. These values must be propagated to the ODE metadata so that the EV and RV records can be differentiated by applications that need it.
 
-To address this issue, ODE added a new field `bsmSource` to the metadata component of all BSM data. BSM Transmit records (`bsmTx RecordType`) will _always_ have `bsmSource = EV`. BSM records received during an event(`bsmLogDuringEvent RecordType`) will have the `bsmSource` field set to `EV` or `RV` according to the value contained in the log record. All BSM records contained in a Received Message file (`rxMsg RecordType`) will _always_ have `bsmSource = RV` by default.
+To address this issue, ODE added a new field `bsmSource` to the metadata component of all BSM data. BSM Transmit records (`bsmTx RecordType`) will _always_ have `bsmSource = EV`. BSM records received during an event(`bsmLogDuringEvent RecordType`) will have the `bsmSource` field set to `EV` or `RV` according to the value contained in the log record. BSM records contained in a Received Message file (`rxMsg RecordType`) will _always_ have `bsmSource = RV` by default.
+
+Since this is a new field in the metadata, previously archived records must be modified to contain the following:
+```
+* bsmTx => bsmSource = EV
+* bsmRx => bsmSource = RV
+* bsmLogDuringEvent => bsmSource = unknown (because there is no practical way to determine the bsmSource)
+
+
