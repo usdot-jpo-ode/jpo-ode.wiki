@@ -25,6 +25,7 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 #### Log Files
 - [Import RSU log file of BSMs and IEEE metadata](Import-BSMs-from-RSU-log-file)
 - [Import RSU log file of TIMs and IEEE metadata](Import-TIMs-from-RSU-log-file)
+- [Log File Changes for schemaVersion 4](Log-File-Changes)
 
 
 #### BSM
