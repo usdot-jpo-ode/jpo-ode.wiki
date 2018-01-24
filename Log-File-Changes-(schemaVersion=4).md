@@ -3,6 +3,7 @@ The changes documented in this wiki page were prompted by the following Jira tic
 * ODE-690: Incorrect BSM transmit validation signature
 * ODE-685: Adding fields for host and remote vehicles for BSMs
 
+These changes are are prompted by `schemaVersion=4`
 ## ODE-689: .h files from Lear needs to be updated
 Lear had a problem in the previous .h file that defines the log file record structures and valid values. The change is how messages are validated for signatures. Previously `success` was defined as `1` and `failure` as `0`. Now, `0` represents `validSignature` and `1` represents a status code indicating why the signature validation failed.
 
