@@ -63,4 +63,8 @@ Since this is a new field in the metadata, previously archived records must be m
 * bsmRx => bsmSource = RV
 * bsmLogDuringEvent => bsmSource = unknown (because there is no practical way to determine the bsmSource)
 
+[Sample output](files/bsmSourceTesting.json) with new metadata version can be found [here](files/bsmSourceTesting.json).
 
+```
+*It is recommended that the applications receving the data handle the old schema and the new schema dynamically according to the `schemaVersion` and apply the above transformation rules appropriately and according to the schema acceptable by the application.*
+```

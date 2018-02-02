@@ -1,0 +1,176 @@
+// BSM Log During Event
+// bsmSource present - can be EV or RV
+// securityResultCode present
+// validSignature not present
+"metadata": {
+    "bsmSource": "RV",
+    "logFileName": "bsmLogDuringEvent_1504882279_2001_3A470_3A41af_3A1_3A0_3A63ff_3Afead_3A525.csv",
+    "recordType": "bsmLogDuringEvent",
+    "securityResultCode": "success",
+    "payloadType": "us.dot.its.jpo.ode.model.OdeBsmPayload",
+    "serialId": {
+      "streamId": "e1f14ef4-22fa-4b95-b8fd-793a7b3c98b1",
+      "bundleSize": 1,
+      "bundleId": 3,
+      "recordId": 2,
+      "serialNumber": 0
+    },
+    "odeReceivedAt": "2018-01-25T19:14:33.114Z[UTC]",
+    "schemaVersion": 4,
+    "recordGeneratedAt": "2017-09-08T14:51:19.294Z[UTC]",
+    "recordGeneratedBy": "OBU",
+    "sanitized": false
+}
+
+// bsmTx 
+// bsmSource present - EV as expected
+// securityResultCode present
+// validSignature not present
+"metadata": {
+  "bsmSource": "EV",
+  "logFileName": "bsmTx_1516820001_fe80%3A%3Ae8db%3A79ff%3Afe77%3A4bec.csv",
+  "recordType": "bsmTx",
+  "securityResultCode": "unknown",
+  "payloadType": "us.dot.its.jpo.ode.model.OdeBsmPayload",
+  "serialId": {
+    "streamId": "79dda3da-1d00-4356-b728-aed7d5148b53",
+    "bundleSize": 1,
+    "bundleId": 9,
+    "recordId": 2,
+    "serialNumber": 0
+  },
+  "odeReceivedAt": "2018-01-26T16:54:21.663Z[UTC]",
+  "schemaVersion": 4,
+  "recordGeneratedAt": "2018-01-24T18:51:54.323Z[UTC]",
+  "recordGeneratedBy": "OBU",
+  "sanitized": false
+}
+
+// rxMsg - OdeBsmPayload
+// bsmSource present - RV as excpected
+// securityResultCode present
+// validSignature not present
+"metadata": {
+  "bsmSource": "RV",
+  "logFileName": "rxMsg_1512423688_2620%3A31%3A40e0%3A877%3A%3A1.csv",
+  "recordType": "rxMsg",
+  "securityResultCode": "success",
+  "payloadType": "us.dot.its.jpo.ode.model.OdeBsmPayload",
+  "serialId": {
+    "streamId": "5b2fab44-3917-4f77-9c21-db157b3dc071",
+    "bundleSize": 1,
+    "bundleId": 10,
+    "recordId": 2,
+    "serialNumber": 0
+  },
+  "odeReceivedAt": "2018-01-26T17:27:43.632Z[UTC]",
+  "schemaVersion": 4,
+  "recordGeneratedAt": "2017-12-04T21:41:28.400Z[UTC]",
+  "recordGeneratedBy": "OBU",
+  "sanitized": false
+}
+
+// rxMsg - OdeTimPayload
+// bsmSource not present
+// securityResultCode present
+// validSignature not present
+"metadata": {
+  "securityResultCode": "success",
+  "recordGeneratedBy": "OBU",
+  "receivedMessageDetails": {
+    "locationData": {
+      "elevation": 1504,
+      "heading": 253.6,
+      "latitude": 40.5720511,
+      "speed": 0.06,
+      "longitude": -105.0467933
+    },
+    "rxSource": "RSU"
+  },
+  "schemaVersion": 4,
+  "payloadType": "us.dot.its.jpo.ode.model.OdeTimPayload",
+  "serialId": {
+    "recordId": 2,
+    "serialNumber": 0,
+    "streamId": "9dc08774-560b-4b42-9dd9-e63541ded1b5",
+    "bundleSize": 1,
+    "bundleId": 7
+  },
+  "sanitized": false,
+  "recordGeneratedAt": "2017-10-18T15:48:19.115Z[UTC]",
+  "recordType": "rxMsg",
+  "logFileName": "rxMsg_1508341730_2001_470_11_456_226_adff_fe05_14b1.csv",
+  "odeReceivedAt": "2018-01-26T16:53:20.982Z[UTC]"
+}
+
+// dnMsg
+// bsmSource not present
+// securityResultCode present
+// validSignature not present
+"metadata": {
+  "securityResultCode": "success",
+  "recordGeneratedBy": "OBU",
+  "receivedMessageDetails": {
+    "locationData": {
+      "elevation": 1755.5,
+      "heading": 14.2125,
+      "latitude": 40.8884253,
+      "speed": 32.74,
+      "longitude": -104.9504226
+    },
+    "rxSource": "NA"
+  },
+  "schemaVersion": 4,
+  "payloadType": "us.dot.its.jpo.ode.model.OdeTimPayload",
+  "serialId": {
+    "recordId": 2,
+    "serialNumber": 0,
+    "streamId": "7f172562-a82f-4a47-98b2-e22111cbdf6e",
+    "bundleSize": 1,
+    "bundleId": 4
+  },
+  "sanitized": false,
+  "recordGeneratedAt": "2017-10-10T18:24:28Z[UTC]",
+  "recordType": "dnMsg",
+  "logFileName": "dnMsg_1507660302_2001%3A470%3A41af%3A1%3A226%3Aadff%3Afe05%3A2561.csv",
+  "odeReceivedAt": "2018-01-26T16:51:38.67Z[UTC]"
+}
+
+// driver alert
+// bsmSource not present
+// securityResultCode present
+// validSignature not present
+{
+    "metadata": {
+        "receivedMessageDetails": {
+            "locationData": {
+                "latitude": "41.110351",
+                "longitude": "-104.8015318",
+                "elevation": "0",
+                "speed": "0",
+                "heading": "179.5"
+            },
+            "rxSource": "NA"
+        },
+        "logFileName": "driverAlert_1509662187_fe80226adfffe051d41.csv",
+        "recordType": "driverAlert",
+        "securityResultCode": "unknown",
+        "payloadType": "us.dot.its.jpo.ode.model.OdeDriverAlertPayload",
+        "serialId": {
+            "streamId": "d59a4c57-756e-4e5e-88e9-f5cd5f614e29",
+            "bundleSize": 1,
+            "bundleId": 5,
+            "recordId": 2,
+            "serialNumber": 0
+        },
+        "odeReceivedAt": "2018-02-02T17:04:24.223Z[UTC]",
+        "schemaVersion": 4,
+        "recordGeneratedAt": "2017-11-02T22:25:10.341Z[UTC]",
+        "recordGeneratedBy": "OBU",
+        "sanitized": false
+    },
+    "payload": {
+        "alert": "BSW"
+    }
+}
+
