@@ -62,7 +62,7 @@ Since this is a new field in the metadata, previously archived records must be m
 * bsmTx => bsmSource = EV
 * bsmRx => bsmSource = RV
 * bsmLogDuringEvent => bsmSource = unknown (because there is no practical way to determine the bsmSource)
-
+```
 [Sample output](files/bsmSourceTesting.json) with new metadata version can be found [here](files/bsmSourceTesting.json).
 
 ```
