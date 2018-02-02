@@ -20,7 +20,8 @@ PYTHONPATH needs to be set to the top level of the repository
 
 `export PYTHONPATH=/path/to/your/crypto-test-vectors`
 
-*Note*
+**Note**
+
 The application outputs the results to: 
 
 ```
@@ -56,7 +57,8 @@ So in total:
 java -jar target/mbr-builder-1.3-SNAPSHOT.jar --messageType=enrollment --controlFile=../camp-submission-tool/controlFiles/msenrollment.json
 ```
 
-*Note*
+**Note**
+
 If you have already run the code and a folder with an identical vehicleId already exists, the code will throw an error. Simply delete that folder between runs.
 
 ---
