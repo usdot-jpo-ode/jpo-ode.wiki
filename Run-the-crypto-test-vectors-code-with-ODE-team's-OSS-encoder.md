@@ -1,7 +1,8 @@
-## Overview
+# Overview
 This will outline the steps to create a CSR using the crypto-test-vectors repository with the modifications to use the ODE team's OSS encoder. For all intents and purposes, the only changes were Maven dependencies in the pom.xml, import statements in relevant classes, and commenting out code with not-included dependencies. For a full list of changes, see the `git_diff.txt` file in the top directory. 
 
----
+# Process
+
 ### 1. Unzip the code
 
 ---
@@ -40,6 +41,7 @@ I have created my own control file `msenrollment.json` which is located in `/cry
 
 `mvn clean install`
 
+---
 ### 5. Run the code with desired arguments
 
 For enrollment CSRs you will use these arguments:
