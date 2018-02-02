@@ -63,5 +63,8 @@ In the logs you will see these statements, the hex CSR being the third:
 2018-02-02 14:41:08.032  INFO 16293 --- [           main] o.c.m.enrollment.EnrollmentProcessor     : Encocded data: 0383...e3408
 ```
 
+The encoded CSR will be saved to:
+
+`/crypto-test-vectors/java-asn1-manager/Google Drive/eTrans Top Level/Clients/CAMP/MAI Project/MAI Tests/Enrolled Vehicles/<vehicleId>/enrollment_request.oer`
 
 
