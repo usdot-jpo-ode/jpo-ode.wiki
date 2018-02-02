@@ -22,7 +22,9 @@ PYTHONPATH needs to be set to the top level of the repository
 *Note*
 The application outputs the results to: 
 
-`/crypto-test-vectors/java-asn1-manager/Google Drive/eTrans Top Level/Clients/CAMP/MAI Project/MAI Tests/Enrolled Vehicles/<vehicleId>/`
+```
+/crypto-test-vectors/java-asn1-manager/Google Drive/eTrans Top Level/Clients/CAMP/MAI Project/MAI Tests/Enrolled Vehicles/<vehicleId>/
+```
 
 The application may throw an error if this folder doesn't exist. If so, create it.
 
@@ -48,7 +50,9 @@ For enrollment CSRs you will use these arguments:
 
 So in total:
 
-`java -jar target/mbr-builder-1.3-SNAPSHOT.jar --messageType=enrollment --controlFile=../camp-submission-tool/controlFiles/msenrollment.json`
+```
+java -jar target/mbr-builder-1.3-SNAPSHOT.jar --messageType=enrollment --controlFile=../camp-submission-tool/controlFiles/msenrollment.json
+```
 
 *Note*
 If you have already run the code and a folder with an identical vehicleId already exists, the code will throw an error. Simply delete that folder between runs.
@@ -65,6 +69,8 @@ In the logs you will see these statements, the hex CSR being the third:
 
 The encoded CSR will be saved to:
 
-`/crypto-test-vectors/java-asn1-manager/Google Drive/eTrans Top Level/Clients/CAMP/MAI Project/MAI Tests/Enrolled Vehicles/<vehicleId>/enrollment_request.oer`
+```
+/crypto-test-vectors/java-asn1-manager/Google Drive/eTrans Top Level/Clients/CAMP/MAI Project/MAI Tests/Enrolled Vehicles/<vehicleId>/enrollment_request.oer
+```
 
 
