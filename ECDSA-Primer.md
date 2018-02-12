@@ -2,6 +2,8 @@
 
 In the context of cryptography, the elliptic-curve digital signing algorithm (ECDSA) is the message signing algorithm chosen for CV deployment. This algorithm uses elliptic curve cryptography to generate a unique number, called a signature, that is appended to messages. ECDSA uses points along a curve to represent keys that are used for signing and verification purposes.
 
+This document consists of a set of definitions for reference, as well as the basic procedure and pseudocode for creating and verifying a signature.
+
 ## Definitions
 
 **Elliptic curve**
@@ -10,11 +12,11 @@ A special curve function that follows the formula y<sup>3</sup> = x<sup>2</sup> 
 
 **Generator Point (G)**
 
-Sometimes called "point at infinity", this number is the chosen starting point from which the `r` and `s` values of the signature are created. If the curve is a defined curve, such as in *secp256k1*, this number is always the same number. The private key of ECDSA is the result of multiplying the generator point by a random number *d<sub>a</sub>*: Q<sub>a</sub> = d<sub>a</sub> x G. Note that this is elliptic curve multiplication.
+Sometimes called "point at infinity", this number is the chosen starting point from which the *r* and *s* values of the signature are created. If the curve is a defined curve, such as in *secp256k1*, this number is always the same number. The private key of ECDSA is the result of multiplying the generator point by a random number *d<sub>a</sub>*: Q<sub>a</sub> = d<sub>a</sub> x G. Note that this is elliptic curve multiplication.
 
 **Public/Private Key** 
 
-In context of ECDSA, keys are points along a chosen curve. Each key is an X, Y point on the elliptic curve. A key point is generated from a private key through *elliptic curve multiplication*. To create a private key, the generator point is "multiplied" by a cryptographic randomly generated number. To create a public key, the private key is "multiplied" 
+In the context of ECDSA, the private key is a cryptographically secure randomly generated integer in the range of [1,*N*-1], where N is the field of the function (see `Field Size (N)` below). The public key is a point that is obtained by doing elliptic curve multiplication of the *generator point* by the private key. Note - the security of ECDSA rests entirely on the difficulty of reversing this multiplication operation.
 
 **Elliptic Curve Multiplication**
 
@@ -61,3 +63,7 @@ This represents how many valid points are possible in a given curve and proven p
 **Ephemeral point** 
 
 TODO. Possibly another name for the generator point? 
+
+## References
+
+Standards Definition Document: `http://www.secg.org/SEC2-Ver-1.0.pdf`
