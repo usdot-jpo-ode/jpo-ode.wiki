@@ -8,6 +8,10 @@ In the context of cryptography, the elliptic-curve digital signing algorithm (EC
 
 A special curve function that follows the formula y<sup>3</sup> = x<sup>2</sup> + *a*x + *b*. The values of *a* and *b* are either chosen (as in *secp256k1*) or are randomly generated (as in *secp256r1*) <sup>Note - not sure if this is correct?</sup>. Note that an elliptic curve in crypto is defined as both the function that maps the curve as well as the set of all valid numbers *[1,n-1]*, the field, that fit a set of security requirements for the curve.
 
+**Generator Point (G)**
+
+Also known as the **generator point** and sometimes called the "point at infinity", this number is the chosen starting point from which the `r` and `s` values of the signature are created. If the curve is a defined curve, such as in *secp256k1*, this number is always the same number. The private key of ECDSA is the result of multiplying the generator point by a random number *d<sub>a</sub>*: Q<sub>a</sub> = d<sub>a</sub> x G. Note that this is elliptic curve multiplication.
+
 **Public/Private Key** 
 
 In context of ECDSA, keys are points along a chosen curve. Each key is an X, Y point on the elliptic curve. A key point is generated from a private key through *elliptic curve multiplication*. To create a private key, the generator point is "multiplied" by a cryptographic randomly generated number. To create a public key, the private key is "multiplied" 
@@ -38,7 +42,12 @@ This is a sha256 hash of the *message*, this is what is actually *signed* by the
 
 **Signature**
 
-A difficult-to-reproduce message appended to a message, secure enough to be considered non-reputable. An ECDSA signature is a concatenation of two numbers, *r* and *s* where 
+A difficult-to-reproduce message appended to a message, secure enough to be considered non-reputable. An ECDSA signature is a concatenation of two numbers, *r* and *s*:
+
+r = x<sub>1</sub> mod n
+s = k<sup>-1</sup> (z + rd<sub>a</sub>) mod n
+
+Where *n* is the largest number in the field of the chosen function, *k* is the CSRNG number, and d<sub>a</sub> is the private key integer. 
 
 **Proven Prime (P)** 
 
@@ -50,4 +59,4 @@ This represents how many valid points are possible in a given curve and proven p
 
 **Ephemeral point** 
 
-Also known as the **generator point** and sometimes called the "point at infinity", this number is the chosen starting point from which the `r` and `s` values of the signature are created. If the curve is a defined curve, such as in *secp256k1*, this number is always the same number. Otherwise this point is a second public key that must be included for key verification. Not necessary for signature validation<sup>Is this true?</sup>. 
+ Otherwise this point is a second public key that must be included for key verification. Not necessary for signature validation<sup>Is this true?</sup>. 
