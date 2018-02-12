@@ -14,7 +14,11 @@ In context of ECDSA, keys are points along a chosen curve. Each key is an X, Y p
 
 **Elliptic Curve Multiplication**
 
+TODO
 
+**Elliptic Curve Addition**
+
+TODO
 
 **secp256r1** 
 
