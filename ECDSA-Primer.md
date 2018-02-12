@@ -66,4 +66,4 @@ TODO. Possibly another name for the generator point?
 
 ## References
 
-Standards Definition Document: `http://www.secg.org/SEC2-Ver-1.0.pdf`
+Standards Definition Document: [http://www.secg.org/SEC2-Ver-1.0.pdf](http://www.secg.org/SEC2-Ver-1.0.pdf)
