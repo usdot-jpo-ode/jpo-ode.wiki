@@ -4,6 +4,18 @@ In the context of cryptography, the elliptic-curve digital signing algorithm (EC
 
 ## Definitions
 
+**Elliptic curve**
+
+A special curve function that follows the formula y<sup>3</sup> = x<sup>2</sup> + *a*x + *b*. The values of *a* and *b* are either chosen (as in *secp256k1*) or are randomly generated (as in *secp256r1*) <sup>Note - not sure if this is correct?</sup>. Note that an elliptic curve in crypto is defined as both the function that maps the curve as well as the set of all valid numbers *[1,n-1]*, the field, that fit a set of security requirements for the curve.
+
+**Public/Private Key** 
+
+In context of ECDSA, keys are points along a chosen curve. Each key is an X, Y point on the elliptic curve. A key point is generated from a private key through *elliptic curve multiplication*. To create a private key, the generator point is "multiplied" by a cryptographic randomly generated number. To create a public key, the private key is "multiplied" 
+
+**Elliptic Curve Multiplication**
+
+
+
 **secp256r1** 
 
 The standard ECDSA implementation chosen for CV deployments. This defines a proven prime from which all public/private keys are predictably derived. Uses a random curve.
@@ -18,14 +30,20 @@ The data we want to sign, in the context of the ODE this is an ASN.1-encoded IEE
 
 **Digest** 
 
-This is a sha256 hash of the *message*, this is what is actually *signed* by the ECDSA routine.
+This is a sha256 hash of the *message*, this is what is actually *signed* by the ECDSA routine. By definition of a hashing function, a message digest is always a fixed length.
+
+**Signature**
+
+A difficult-to-reproduce message appended to a message, secure enough to be considered non-reputable. An ECDSA signature is a concatenation of two numbers, *r* and *s* where 
 
 **Proven Prime (P)** 
 
-This is a large prime number chosen by a given standard. In *secp256k1* corresponding to the value 2<sup>256</sup> - 2<sup>32</sup> - 2<sup>9</sup> - 2<sup>8</sup> - 2<sup>7</sup> - 2<sup>4</sup> - 1. Equivalent to 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f or approximately 1.158 x 10<sup>77</sup>. All valid points on the *secp256k1* curve are less than this number, because to generate a point the X and Y values are the result of a modulo function by this number. In the case of *secp256r1*, this number is created through a guess-and-check process and _then included for reference for verifying public key<sup>Not sure if this is true?</sup>_
+This is a large prime number chosen by a given standard. In *secp256k1* corresponding to the value 2<sup>256</sup> - 2<sup>32</sup> - 2<sup>9</sup> - 2<sup>8</sup> - 2<sup>7</sup> - 2<sup>4</sup> - 1. Equivalent to 0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffefffffc2f or approximately 1.158 x 10<sup>77</sup>. All valid points on the *secp256k1* curve are less than this number, because to generate a point the X and Y values are the result of a modulo function by this number. In the case of *secp256r1*, this number is created through a guess-and-check process and _then included for reference for verifying public key<sup>Not sure if this is true?</sup>. 
 
 **Field Size (N)**
 
-This represents how many valid points are possible in a given curve and proven prime. In the context of CV, this number is 
+This represents how many valid points are possible in a given curve and proven prime. In the context of CV, this number is `0xFFFFFFFF00000000FFFFFFFFFFFFFFFFBCE6FAADA7179E84F3B9CAC2FC632551`. A special property of ECDSA math is that these numbers are unique to a specific curve.
 
 **Ephemeral point** 
+
+Also known as the **generator point** and sometimes called the "point at infinity", this number is the chosen starting point from which the `r` and `s` values of the signature are created. If the curve is a defined curve, such as in *secp256k1*, this number is always the same number. Otherwise this point is a second public key that must be included for key verification. Not necessary for signature validation<sup>Is this true?</sup>. 
