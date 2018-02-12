@@ -45,6 +45,7 @@ This is a sha256 hash of the *message*, this is what is actually *signed* by the
 A difficult-to-reproduce message appended to a message, secure enough to be considered non-reputable. An ECDSA signature is a concatenation of two numbers, *r* and *s*:
 
 r = x<sub>1</sub> mod n
+
 s = k<sup>-1</sup> (z + rd<sub>a</sub>) mod n
 
 Where *n* is the largest number in the field of the chosen function, *k* is the CSRNG number, and d<sub>a</sub> is the private key integer. 
