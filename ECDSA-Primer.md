@@ -10,7 +10,7 @@ A special curve function that follows the formula y<sup>3</sup> = x<sup>2</sup> 
 
 **Generator Point (G)**
 
-Also known as the **generator point** and sometimes called the "point at infinity", this number is the chosen starting point from which the `r` and `s` values of the signature are created. If the curve is a defined curve, such as in *secp256k1*, this number is always the same number. The private key of ECDSA is the result of multiplying the generator point by a random number *d<sub>a</sub>*: Q<sub>a</sub> = d<sub>a</sub> x G. Note that this is elliptic curve multiplication.
+Sometimes called "point at infinity", this number is the chosen starting point from which the `r` and `s` values of the signature are created. If the curve is a defined curve, such as in *secp256k1*, this number is always the same number. The private key of ECDSA is the result of multiplying the generator point by a random number *d<sub>a</sub>*: Q<sub>a</sub> = d<sub>a</sub> x G. Note that this is elliptic curve multiplication.
 
 **Public/Private Key** 
 
@@ -59,4 +59,4 @@ This represents how many valid points are possible in a given curve and proven p
 
 **Ephemeral point** 
 
- Otherwise this point is a second public key that must be included for key verification. Not necessary for signature validation<sup>Is this true?</sup>. 
+TODO. Possibly another name for the generator point? 
