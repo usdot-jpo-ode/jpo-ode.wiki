@@ -64,6 +64,17 @@ This represents how many valid points are possible in a given curve and proven p
 
 TODO. Possibly another name for the generator point? 
 
+## Signature Creation and Verification
+
+### Signature verification
+
+1. Create a digest of the message
+
+2. 
+
+TODO
+
+
 ## References
 
 Standards Definition Document: [http://www.secg.org/SEC2-Ver-1.0.pdf](http://www.secg.org/SEC2-Ver-1.0.pdf)
