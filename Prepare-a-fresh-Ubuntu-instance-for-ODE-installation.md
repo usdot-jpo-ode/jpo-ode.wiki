@@ -41,7 +41,7 @@ export JAVA_HOME=/usr/lib/jvm/java-8-oracle
 
 
 ### 6. Restart Docker Daemon
-#### IMPORTANT! Must log out then log back in before doing this step to allow the permissions change from step 3 to take effect.
+#### IMPORTANT! Must log out then log back in before doing this step to allow the permissions change from step 4 to take effect.
 ```
 sudo service docker restart
 ```
