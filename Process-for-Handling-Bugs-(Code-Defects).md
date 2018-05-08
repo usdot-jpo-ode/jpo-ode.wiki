@@ -4,3 +4,4 @@ When a Bug is discovered, create an [issue](https://github.com/usdot-jpo-ode/jpo
 * Title:  Short but descriptive 
 * Description: Describe what should be happening and what is currently happening.
 * Instructions: Outline the steps to reproduce it
+* Logs: Attach or paste ODE and/or module logs showing any errors that may have been emanated from the defect.
