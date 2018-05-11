@@ -39,3 +39,6 @@ Notes:
 |RDE_TIM_S3_BUCKET_NAME|RDE TIM S3 depositor bucket name|
 |RDE_TIM_S3_DEPOSIT_KEY|RDE TIM S3 filepath prefix|
 |RDE_TIM_S3_TOPIC|RDE TIM S3 kafka subscription topic|
+|ODE_OUTPUT_SCHEMA_VERSION|Sets the `schemaVersion` desired for output messages.|
+|SEC_CRYPTO_SERVICE_BASE_URI|Sets the URI for the crypto service, used by `ode-security-svcs`. This is the end-point that `ode-security-svcs` uses to perform cryptographic functions such as _signing_, _signature verification_, _encrypting_ and _decrypting_|
+|ODE_SECURITY_SVCS_SIGNATURE_URI|Sets the URI for ODE signature service. If set to `UNSECURED` data will *not* be signed.|
