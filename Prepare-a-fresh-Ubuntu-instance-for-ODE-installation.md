@@ -14,7 +14,7 @@ sudo apt update
 ### 2. Install Maven and verify version
 ```
 sudo apt install maven
-maven -version
+mvn -version
 ```
 
 ### 3. Install Docker
