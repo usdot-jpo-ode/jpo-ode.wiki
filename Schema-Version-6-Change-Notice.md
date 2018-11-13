@@ -11,7 +11,7 @@ The following changes are included in `schemaVersion=6` implementation:
 7.	ODE timestamp format was modified to be fully compliant with ISO date/time format by eliminating the non-standard `[ZoneID]` component following the ISO timestamp.
 8.	` jpo-s3-deposit	` and ` jpo-security-svcs` submodules’ Maven build scripts were updated to perform the build inside the docker image process and enable it to be occur when the parent module `jpo-ode` docker image is being built. Previously, the submodules needed to be compiled separately and manually before the container image were to be built and that caused issues with old image being deployed in the container if the separate build was not done in advance.
 
-# [Sample topic.J2735TimBroadcastJson](#Sample-topic.J2735TimBroadcastJson)
+# Sample topic.J2735TimBroadcastJson
 
 ```
 {
