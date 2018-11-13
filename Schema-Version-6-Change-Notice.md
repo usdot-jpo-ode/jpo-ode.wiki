@@ -10,6 +10,13 @@ The following changes are included in `schemaVersion=6` implementation:
 6.	`docs/ODESwagger.yaml` and `docs/ODE_Output_Schema_Reference.docx` were updated to reflect the new and modified elements in the ODE output schema, specifically for the new `topic.J2735TimBroadcastJson`. The only change to the REST API schema is the repositioning of ` payload/data/index` into ` metadata/request/ode/rsuIndex`.
 7.	ODE timestamp format was modified to be fully compliant with ISO date/time format by eliminating the non-standard `[ZoneID]` component following the ISO timestamp.
 8.	` jpo-s3-deposit	` and ` jpo-security-svcs` submodules’ Maven build scripts were updated to perform the build inside the docker image process and enable it to be occur when the parent module `jpo-ode` docker image is being built. Previously, the submodules needed to be compiled separately and manually before the container image were to be built and that caused issues with old image being deployed in the container if the separate build was not done in advance.
+9.	` jpo-security-svcs` submodule will now log a warning and return a message in the REST response if required configuration parameters are not set. The response status will also be a 404, "Not Found". The response may look like the following:
+```
+{
+  "result": "<The received message unsigned and unchanged>",
+  "warn": "Properties sec.cryptoServiceBaseUri=<value of sec.cryptoServiceBaseUri>, sec.cryptoServiceEndpointSignPath=<value of sec.cryptoServiceEndpointSignPath > Not defined. Returning the message unchanged."
+}
+```
 
 # [Sample topic.J2735TimBroadcastJson](#sample-ref)
 
