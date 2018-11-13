@@ -2,7 +2,7 @@
 # Change Notes
 
 The following changes are included in `schemaVersion=6` implementation:
-1.	Traveler Information Message (TIM) broadcast requests are published into a new `topic.J2735TimBroadcastJson`. These messages comply with SAE J2735 2016 standard definition of TIM messages. The existing `topic.OdeTimBroadcastJson` still provides the TIM message broadcast request made by the Transportation Management Center (TMC), received, processed and broadcast by ODE to all designated recipients, i.e. Road Side Unit (RSU), and/or U.S. DOT Situation Data Warehouse (SDW). The schema for the new topic is described in `docs/ODE_Output_Schema_Reference.docx`. In summary, new `request` data structure has been included in the output `metadata`. See [[Sample topic.J2735TimBroadcastJson|sample-topicj2735timbroadcastjson]] <https://github.com/usdot-jpo-ode/jpo-ode/wiki/_new#sample-topicj2735timbroadcastjson>. 
+1.	Traveler Information Message (TIM) broadcast requests are published into a new `topic.J2735TimBroadcastJson`. These messages comply with SAE J2735 2016 standard definition of TIM messages. The existing `topic.OdeTimBroadcastJson` still provides the TIM message broadcast request made by the Transportation Management Center (TMC), received, processed and broadcast by ODE to all designated recipients, i.e. Road Side Unit (RSU), and/or U.S. DOT Situation Data Warehouse (SDW). The schema for the new topic is described in `docs/ODE_Output_Schema_Reference.docx`. In summary, new `request` data structure has been included in the output `metadata`. See [[Sample topic.J2735TimBroadcastJson|sample-ref]] <https://github.com/usdot-jpo-ode/jpo-ode/wiki/_new#sample-topicj2735timbroadcastjson>. 
 2.	`request` structure has also been added to ` topic.OdeTimBroadcastJson` metadata structure.
 3.	`index` element has been removed from the `payload/data` structure. In its stead, `rsuIndex` element has been added to `metadata/request/ode` structure. It provides the same semantics as the prior `payload/data/index` element.
 4.	`docker-compose.yml` file has been upgraded to `version: '3'`
@@ -11,7 +11,7 @@ The following changes are included in `schemaVersion=6` implementation:
 7.	ODE timestamp format was modified to be fully compliant with ISO date/time format by eliminating the non-standard `[ZoneID]` component following the ISO timestamp.
 8.	` jpo-s3-deposit	` and ` jpo-security-svcs` submodules’ Maven build scripts were updated to perform the build inside the docker image process and enable it to be occur when the parent module `jpo-ode` docker image is being built. Previously, the submodules needed to be compiled separately and manually before the container image were to be built and that caused issues with old image being deployed in the container if the separate build was not done in advance.
 
-# Sample topic.J2735TimBroadcastJson
+# [Sample topic.J2735TimBroadcastJson](#sample-ref)
 
 ```
 {
