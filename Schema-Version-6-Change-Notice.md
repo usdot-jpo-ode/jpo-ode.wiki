@@ -2,12 +2,12 @@
 # Change Notes
 
 The following changes are included in `schemaVersion=6` implementation:
-1.	Traveler Information Message (TIM) broadcast requests are published into a new `topic.J2735TimBroadcastJson`. These messages comply with SAE J2735 2016 standard definition of TIM messages. The existing `topic.OdeTimBroadcastJson` still provides the TIM message broadcast request made by the Transportation Management Center (TMC), received, processed and broadcast by ODE to all designated recipients, i.e. Road Side Unit (RSU), and/or U.S. DOT Situation Data Warehouse (SDW). The schema for the new topic is described in `docs/ODE_Output_Schema_Reference.docx`. In summary, new `request` data structure has been included in the output `metadata`. See [Sample topic.J2735TimBroadcastJson](https://github.com/usdot-jpo-ode/jpo-ode/wiki/Schema-Version-6-Change-Notice#sample-topicj2735timbroadcastjson). 
+1.	Traveler Information Message (TIM) broadcast requests are published into a new `topic.J2735TimBroadcastJson` (see See [Sample topic.J2735TimBroadcastJson](https://github.com/usdot-jpo-ode/jpo-ode/wiki/Schema-Version-6-Change-Notice#sample-topicj2735timbroadcastjson)). These messages comply with SAE J2735 2016 standard definition of TIM messages. The existing `topic.OdeTimBroadcastJson` (see See [Sample topic.OdeTimBroadcastJson](https://github.com/usdot-jpo-ode/jpo-ode/wiki/Schema-Version-6-Change-Notice#sample-topicodetimbroadcastjson)) still provides the TIM message broadcast request made by the Transportation Management Center (TMC), received, processed and broadcast by ODE to all designated recipients, i.e. Road Side Unit (RSU), and/or U.S. DOT Situation Data Warehouse (SDW). The schema for the new topic is described in `docs/ODE_Output_Schema_Reference.docx`. In summary, new `request` data structure has been included in the output `metadata`. 
 2.	`request` structure has also been added to `topic.OdeTimBroadcastPojo` and `topic.OdeTimBroadcastJson` metadata structure.
 3.	`index` element has been removed from the `payload/data` structure. In its stead, `rsuIndex` element has been added to each RSU object in `metadata/request/rsus` array. It provides the same information as the prior `payload/data/index` element except that now there can be a unique index for each RSU.
 4.	`docker-compose.yml` file has been upgraded to `version: '3'`
 5.	`jpo-cvdp` submodule and correspondingly a new `docker-compose-ppm-nsv.yml` file has been provided which does not utilize a docker shared volume for accessing PPM module config and map file. This version was produced to work around potential network restrictions behind corporate firewalls which may not allow sharing files between the docker host and the containers.
-6.	`docs/ODESwagger.yaml` and `docs/ODE_Output_Schema_Reference.docx` were updated to reflect the new and modified elements in the ODE output schema, specifically for the new `topic.J2735TimBroadcastJson`. The changes to the REST API schema include a) the repositioning of rsua, snmp and sdw objects from the parent JSON object to a new `request` object and b) the repositioning of `payload/data/index` into each RSU object in `metadata/request/rsus`.
+6.	`docs/ODESwagger.yaml` and `docs/ODE_Output_Schema_Reference.docx` were updated to reflect the new and modified elements in the ODE output schema, specifically for the new `topic.J2735TimBroadcastJson`(see See [Sample TIM Broadcast REST Request](https://github.com/usdot-jpo-ode/jpo-ode/wiki/Schema-Version-6-Change-Notice#sample-topicj2735timbroadcastjson)). The changes to the REST API schema include a) the repositioning of rsua, snmp and sdw objects from the parent JSON object to a new `request` object and b) the repositioning of `payload/data/index` into each RSU object in `metadata/request/rsus`.
 7.	ODE timestamp format was modified to be fully compliant with ISO date/time format by eliminating the non-standard `[ZoneID]` component following the ISO timestamp.
 8.	` jpo-s3-deposit	` and ` jpo-security-svcs` submodules’ Maven build scripts were updated to perform the build inside the docker image process and enable it to be occur when the parent module `jpo-ode` docker image is being built. Previously, the submodules needed to be compiled separately and manually before the container image were to be built and that caused issues with old image being deployed in the container if the separate build was not done in advance.
 9.	` jpo-security-svcs` submodule will now log a warning and return a message in the REST response if required configuration parameters are not set. The response status will also be a 404, "Not Found". The response may look like the following:
@@ -18,7 +18,7 @@ The following changes are included in `schemaVersion=6` implementation:
 }
 ```
 
-# [Sample REST API Request](#sample-ref)
+# Sample TIM Broadcast REST API Request
 
 ```
 {
@@ -133,7 +133,7 @@ The following changes are included in `schemaVersion=6` implementation:
 }
 ```
 
-# [Sample topic.OdeTimBroadcastJson](#sample-ref)
+# Sample topic.OdeTimBroadcastJson
 
 ```
 {
@@ -271,7 +271,7 @@ The following changes are included in `schemaVersion=6` implementation:
 ```
 
 
-# [Sample topic.J2735TimBroadcastJson](#sample-ref)
+# Sample topic.J2735TimBroadcastJson
 
 ```
 {
