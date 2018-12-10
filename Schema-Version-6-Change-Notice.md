@@ -143,32 +143,34 @@ The following changes are included in `schemaVersion=6` implementation:
         "version": 3,
         "verb": "POST"
       },
-      "rsus": [
-        {
-          "rsuTarget": "127.0.0.1",
-          "rsuUsername": "v3user",
-          "rsuPassword": "*",
-          "rsuRetries": 0,
-          "rsuTimeout": 2000,
-          "rsuIndex": 10
-        },
-        {
-          "rsuTarget": "127.0.0.2",
-          "rsuUsername": "v3user",
-          "rsuPassword": "*",
-          "rsuRetries": 1,
-          "rsuTimeout": 1000,
-          "rsuIndex": 10
-        },
-        {
-          "rsuTarget": "127.0.0.3",
-          "rsuUsername": "v3user",
-          "rsuPassword": "*",
-          "rsuRetries": 1,
-          "rsuTimeout": 1000,
-          "rsuIndex": 10
-        }
-      ],
+      "rsus": {
+        rsus: [
+          {
+            "rsuTarget": "127.0.0.1",
+            "rsuUsername": "v3user",
+            "rsuPassword": "*",
+            "rsuRetries": 0,
+            "rsuTimeout": 2000,
+            "rsuIndex": 10
+          },
+          {
+            "rsuTarget": "127.0.0.2",
+            "rsuUsername": "v3user",
+            "rsuPassword": "*",
+            "rsuRetries": 1,
+            "rsuTimeout": 1000,
+            "rsuIndex": 10
+          },
+          {
+            "rsuTarget": "127.0.0.3",
+            "rsuUsername": "v3user",
+            "rsuPassword": "*",
+            "rsuRetries": 1,
+            "rsuTimeout": 1000,
+            "rsuIndex": 10
+          }
+        ]
+      },
       "snmp": {
         "rsuid": "00000083",
         "msgid": 31,
