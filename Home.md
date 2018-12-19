@@ -39,6 +39,7 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 - [Submit TIM to SDW](Submit_TIM_To_SDW-Test)
 - [Query RSU for set TIMs](Query-RSU-for-set-TIMs)
 - [TIM REST endpoint changes](TIM-REST-Endpoint-Changes)
+- [Add RSU credentials to ODE configuration](Add-RSU-credentials-to-ODE-configuration)
 
 #### VSD
 
