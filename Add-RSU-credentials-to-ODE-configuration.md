@@ -2,7 +2,7 @@
 
 The ODE now supports a default username and password configuration for RSU authentication.
 
-This document is for users that would like to deposit, delete, or query messages on an RSU without including them in the REST request JSON body. Storing them in the ODE's configuration is more secure.
+This document is for users that would like to deposit, delete, or query messages on an RSU without including the credentials in the REST request JSON body. Storing them in the ODE's configuration is more secure.
 
 ### Configuration
 
