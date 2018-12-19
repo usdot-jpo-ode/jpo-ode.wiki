@@ -42,3 +42,5 @@ Notes:
 |ODE_OUTPUT_SCHEMA_VERSION|Sets the `schemaVersion` desired for output messages.|
 |SEC_CRYPTO_SERVICE_BASE_URI|Sets the URI for the crypto service, used by `ode-security-svcs`. This is the end-point that `ode-security-svcs` uses to perform cryptographic functions such as _signing_, _signature verification_, _encrypting_ and _decrypting_|
 |ODE_SECURITY_SVCS_SIGNATURE_URI|Sets the URI for ODE signature service. If set to `UNSECURED` data will *not* be signed.|
+|ODE_RSU_USERNAME|Sets the default RSU username to be used. See [here](www.google.com) for more details.|
+|ODE_RSU_PASSWORD|Sets the default RSU password to be used. See [here](www.google.com) for more details.|
