@@ -16,4 +16,4 @@ You may set the RSU username and password in one of three places:
 
 1. Set the environment variables `ODE_RSU_USERNAME` and `ODE_RSU_PASSWORD` on your local machine and then build the ODE as usual
 2. Set the environment variables in your `.env` file. See [Using-the-.env-configuration-file](Using-the-.env-configuration-file) for more information.
-3. Set the values in `ode.rsuUsername` and `ode.rsuPassword` in the file `jpo-ode-svcs/src/main/resources/application.properties`
+3. Set the values in `ode.rsuUsername` and `ode.rsuPassword` in the file `jpo-ode-svcs/src/main/resources/application.properties` before the build or place a pre-configured `application.properties` file in the ODE working directory post-build (usually where `DOCKER_SHARED_VOLUME` points to).
