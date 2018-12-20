@@ -5,6 +5,7 @@ To deploy the software, use the created release tag to pull down the code, build
 git checkout -B dev origin/dev
 git pull --recurse-submodules=yes
 git checkout tags/jpo-ode-<releaseVersion>
+git submodule update --recursive
 ```
 Alternatively, you may run the provided script:
 ```
