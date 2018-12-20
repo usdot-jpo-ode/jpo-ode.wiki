@@ -1,0 +1,12 @@
+To deploy the software, use the created release tag to pull down the code, build and deploy it:
+
+1. Pull from `jpo-ode-<releaseVersion>` tag where <releaseVersion> is the desired version tag
+```
+git checkout -B dev origin/dev
+git checkout tags/jpo-ode-<releaseVersion>
+```
+2. Build and deploy the code using the following commands:
+```
+docker-compose down
+docker-compose up --build -d
+```
