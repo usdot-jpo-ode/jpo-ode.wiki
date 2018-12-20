@@ -3,9 +3,14 @@ To deploy the software, use the created release tag to pull down the code, build
 1. Pull from `jpo-ode-<releaseVersion>` tag where <releaseVersion> is the desired version tag
 ```
 git checkout -B dev origin/dev
-git fetch --recurse-submodules=yes
+git pull --recurse-submodules=yes
 git checkout tags/jpo-ode-<releaseVersion>
 ```
+Alternatively, you may run the provided script:
+```
+. ./scripts/fetch-release.sh <releaseVersion>
+```
+
 2. Build and deploy the code using the following commands:
 ```
 docker-compose down
