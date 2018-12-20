@@ -7,7 +7,7 @@ git fetch --recurse-submodules=yes origin
 ```
 2. Release the software which will promote the version, tag the release, prepare for a new development iteration and merge the tagged release to `stage` branch.
 ```
-. ./release.sh <releaseVersion>
+. ./scripts/release.sh <releaseVersion>
 ```
 where <releaseVersion> is the version that we are releasing, for example 1.2.3
 
