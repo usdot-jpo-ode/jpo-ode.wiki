@@ -17,3 +17,8 @@ Alternatively, you may run the provided script:
 docker-compose down
 docker-compose up --build -d
 ```
+3. Verify running version
+Point your browser to http://YourOdeIpAddress:8080/release and verify that the intended version has been deployed. The browser should display the running version similar to the following:
+```
+{"version":"1.0.1"}
+```
