@@ -9,6 +9,6 @@ git pull --recurse-submodules=yes origin
 ```
 . ./scripts/release.sh <releaseVersion>
 ```
-where <releaseVersion> is the version that we are releasing, for example 1.2.3
+where `<releaseVersion>` is the version that we are releasing, for example 1.2.3
 
 
