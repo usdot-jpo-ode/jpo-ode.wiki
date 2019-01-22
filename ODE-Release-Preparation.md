@@ -2,7 +2,7 @@ When it's time to release the software to production, the following steps need t
 
 1. Switch to `dev` branch which should contain the latest code to be released:
 ```
-git checkout -B dev origin/deb
+git checkout -B dev origin/dev
 git fetch --recurse-submodules=yes origin
 ```
 2. Release the software which will promote the version, tag the release, prepare for a new development iteration and merge the tagged release to `stage` branch.
