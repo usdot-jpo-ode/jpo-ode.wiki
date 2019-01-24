@@ -11,11 +11,11 @@ The following changes are included in `schemaVersion=6` implementation:
 
 # Sample Data
 * [Sample TIM Broadcast REST API Request with MULTIPLE RSUs](https://github.com/usdot-jpo-ode/jpo-ode/wiki/files/Sample_TIM_Broadcast_REST_API_Request_with_MULTIPLE_RSUs.json)
-* (Sample TIM Broadcast REST API Request with SINGLE RSU)[files/Sample TIM Broadcast REST API Request with SINGLE RSU.json)]
-* (Sample topic.OdeTimBroadcastJson with MULTIPLE RSUs)[files/Sample topic.OdeTimBroadcastJson with MULTIPLE RSUs.json)]
-* (Sample topic.OdeTimBroadcastJson with SINGLE RSU)[files/Sample topic.OdeTimBroadcastJson with SINGLE RSU.json)]
-* (Sample topic.J2735TimBroadcastJson with MULTIPLE RSUs)[files/Sample topic.J2735TimBroadcastJson with MULTIPLE RSUs.json)]
-* (Sample topic.J2735TimBroadcastJson with SINGLE RSU)[files/Sample topic.J2735TimBroadcastJson with SINGLE RSU.json)]
+* [Sample TIM Broadcast REST API Request with SINGLE RSU](https://github.com/usdot-jpo-ode/jpo-ode/wiki/files/Sample_TIM_Broadcast_REST_API_Request_with_SINGLE_RSU.json)
+* [Sample topic.OdeTimBroadcastJson with MULTIPLE RSUs](https://github.com/usdot-jpo-ode/jpo-ode/wiki/files/Sample_topic.OdeTimBroadcastJson_with_MULTIPLE_RSUs.json)
+* [Sample topic.OdeTimBroadcastJson with SINGLE RSU](https://github.com/usdot-jpo-ode/jpo-ode/wiki/files/Sample_topic.OdeTimBroadcastJson_with_SINGLE_RSU.json)
+* [Sample topic.J2735TimBroadcastJson with MULTIPLE RSUs](https://github.com/usdot-jpo-ode/jpo-ode/wiki/files/Sample_topic.J2735TimBroadcastJson_with_MULTIPLE_RSUs.json)
+* [Sample topic.J2735TimBroadcastJson with SINGLE RSU](https://github.com/usdot-jpo-ode/jpo-ode/wiki/files/Sample_topic.J2735TimBroadcastJson_with_SINGLE_RSU.json)
 
 
 
