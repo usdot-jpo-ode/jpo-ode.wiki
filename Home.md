@@ -19,6 +19,9 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 - [Docker fix for SSL issues due to corporate network](Docker-fix-for-SSL-issues-due-to-corporate-network)
 - [Build and install the ODE with the open-source ASN encoder/decoder module](Run-the-ODE-using-the-ASN-codec-module)
 
+#### SDW Depositor Module
+- [Migrating from SDW websocket depositor to SDW Depositor Submodule](Migrating-from-SDW-websocket-depositor-to-SDW-Depositor-Submodule)
+
 #### Testing
 - [Using the ODE test harness](Using-the-ODE-test-harness)
 
