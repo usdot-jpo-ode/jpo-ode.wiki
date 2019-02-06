@@ -2,7 +2,7 @@
 
 The new Situation Data Warehouse supports depositing messages over a REST interface, instead of using Websockets.
 
-The ODE team has created a new [SDW Depositor module]https://github.com/usdot-jpo-ode/jpo-sdw-depositor() for this service that can be used as a standalone depositor or as an ODE submodule. This document is meant to guide users who currently use the Websocket interface and want to migrate to the new REST interface and SDW Depositor module.
+The ODE team has created a new [SDW Depositor module](https://github.com/usdot-jpo-ode/jpo-sdw-depositor) for this service that can be used as a standalone depositor or as an ODE submodule. This document is meant to guide users who currently use the Websocket interface and want to migrate to the new REST interface and SDW Depositor module.
 
 ## Instructions
 
