@@ -12,4 +12,13 @@ The ODE team has created a new [SDW Depositor module](https://github.com/usdot-j
 3. Pull the latest release of the ODE [instructions](ODE-Release-Deployment)
 4. Rename `sample.env` to `.env`
 5. Copy the values from your backup env file to the new `.env` file
+6. Fill out these values:
+  - `SDW_USERNAME`
+  - `SDW_PASSWORD`
+  - Set this value to false: `ODE_DEPOSIT_SDW_MESSAGES_OVER_WEBSOCKET=false`
+  - If needed, override the default SDW configuration with these values:
+    - `SDW_DESTINATION_URL`
+    - `SDW_GROUP_ID`
+    - `SDW_KAFKA_PORT`
+    - `SDW_SUBSCRIPTION_TOPIC`
 6. Build and deploy as usual
