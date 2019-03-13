@@ -2,7 +2,7 @@
 * [ODE Release 1.0.5](ODE-Release-1.0.5)
 
 # Change Notices
-* [December 2018 ODE Change Notice](December-2018-ODE-Change-Notice)
+* [Release Notes](https://github.com/usdot-jpo-ode/jpo-ode/blob/master/ReleaseNotes.md)
 
 # Informational Reference
 * [Decode a file with asn1c](Decode-a-file-with-asn1c)
