@@ -2,11 +2,11 @@
 * [ODE Release 1.0.5](ODE-Release-1.0.5)
 
 # Change Notices
-* December 2018 ODE Change Notice
+* [December 2018 ODE Change Notice](December 2018 ODE Change Notice)
 
 # Informational Reference
-* Decode a file with asn1c
-* Deposit BSM to S3
+* [Decode a file with asn1c](Decode-a-file-with-asn1c)
+* [Deposit BSM to S3](Deposit-BSM-to-S3)
 * Docker fix for SSL issues due to corporate network
 * Docker management
 * ECDSA Primer
