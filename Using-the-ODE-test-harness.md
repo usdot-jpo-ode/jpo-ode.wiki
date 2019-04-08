@@ -42,3 +42,5 @@ The following diagram illustrates the relationship between these modules.
 The test harness script includes a series of log statements and assertions. A successful test run will end with a `All tests have passed` at the end. Unsuccessful test runs will exit with messages indicating the failure.
 
 For more details, please read the [ode-output-validator-library library](https://github.com/usdot-jpo-ode/ode-output-validator-library) documentation.
+
+[Canary Lambda function](https://github.com/usdot-its-jpo-data-portal/canary-lambda), a DataHub early warning system also uses [ode-output-validator-library library](https://github.com/usdot-jpo-ode/ode-output-validator-library) to validate data received from Wyoming into the repository.
