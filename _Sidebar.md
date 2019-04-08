@@ -3,7 +3,7 @@
 
 # Change Notices
 * [Release Notes](https://github.com/usdot-jpo-ode/jpo-ode/blob/master/ReleaseNotes.md)
-* [Using the ODE test harness]
+* [Using_the_ODE_test_harness]
 
 # Informational Reference
 * [Decode a file with asn1c](Decode-a-file-with-asn1c)
