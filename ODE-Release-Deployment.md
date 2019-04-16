@@ -2,7 +2,7 @@ To deploy the software, use the created release tag to pull down the code, build
 
 1. Pull from `jpo-ode-<releaseVersion>` tag where <releaseVersion> is the desired version tag
 ```
-git pull --recurse-submodules
+git pull --tags --recurse-submodules
 git checkout tags/jpo-ode-<releaseVersion>
 git submodule update --recursive --init
 ```
