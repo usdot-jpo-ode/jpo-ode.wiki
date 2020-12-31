@@ -38,6 +38,7 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 - [Import, decode, and deliver BSM](Import-Decode-and-Deliver-BSM-Test)
 - [Receive BSMs over UDP](Receive-BSMs-over-UDP)
 - [Signed Message File Import](Signed-Message-File-Import)
+- [RSU received BSM over UDP and decode](RSU-to-ODE-over-UDP-ingest-and-decoding)
 #### TIM
 
 - [Delete TIM on RSU](Delete-TIM-on-RSU-test)
