@@ -39,7 +39,7 @@ If you need to provide supporting files, add the files to the _files_ folder. If
 - [Receive BSMs over UDP](Receive-BSMs-over-UDP)
 - [Signed Message File Import](Signed-Message-File-Import)
 - [RSU received BSM over UDP and decode](RSU-to-ODE-over-UDP-ingest-and-decoding)
-- [Local integration testing for decoding UPER encoded BSM JSON](Integration-testing-for-decoding-UPER-encoded-BSM-JSON-string.)
+- [Local integration testing for decoding UPER encoded BSM JSON](Integration-testing-for-decoding-UPER-encoded-BSM-JSON-string)
 #### TIM
 
 - [Delete TIM on RSU](Delete-TIM-on-RSU-test)
