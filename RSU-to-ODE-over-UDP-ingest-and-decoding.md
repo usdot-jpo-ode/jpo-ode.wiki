@@ -24,6 +24,6 @@ It is recommended to run this on a Linux system, but it may be possible to run t
 3. Look at the same docker container logs to see if there are any errors occurring with the BSM JSON creation or decoding
 
 ### Image of the docker container logs in a good state:
-
+![ODE Console logs](images/RSU_to_ODE_dockerlogs.PNG)
 
 UDP code can be located at: jpo-ode/jpo-ode-svcs/src/main/java/us/dot/its/jpo/ode/udp/bsm/BsmReceiver.java
