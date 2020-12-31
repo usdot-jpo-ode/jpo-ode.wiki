@@ -17,7 +17,7 @@ It is recommended to run this on a Linux system, but it may be possible to run t
 4. Open `http://localhost:8080` on an internet browser on the Linux machine running the ODE and scroll to the bottom of the page to the console. A steady stream of output should be displaying the now decoded BSM messages that the ODE is receiving over UDP IPv4.
 
 ### Image of what the console should look like: 
-![ODE Console logs](images/RSU%20to%20ODE%20browserconsole.png)
+![ODE Console logs](images/RSU_to_ODE_browserconsole.png)
 ## Troubleshooting
 1. Check if the Linux machine is receiving the UDP messages on port 46800 by using nc or tcpdump `sudo tcpdump -i enp0s25 -n udp port 46800`
 2. Check if the ODE is receiving the UDP messages by taking a look at the docker container logs `sudo docker logs jpo-ode_ode_1 --tail 200`
