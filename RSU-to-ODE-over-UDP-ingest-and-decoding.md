@@ -7,14 +7,17 @@ It is recommended to run this on a Linux system, but it may be possible to run t
 
 ## Local Environment Setup
 1. Ensure port 46800 is not blocked on your firewall settings
-- Run this command to ensure it is not: `sudo ufw allow 46800`
+-- Run this command to ensure it is not: `sudo ufw allow 46800`
 2. Verify incoming UDP traffic on port 46800 with nc or tcpdump
+-- Run this tcpdump command to verify incoming UDP traffic on port 46800: `tcpdump -i enp0s25 -n udp port 46800`
 
 ## Procedure
 1. Get the latest code for ODE from the corresponding branch with the UDP supporting code. At the time of this writing, it would be the dev branch but it will eventually be available on the main/master branch.
 2. Follow the instructions found on the jpo-ode repository README for setting up the ODE to launch and run on docker.
-3. The UDP code will already be running shortly after a successful launch of the ODE containers
-4. Open `http://localhost:8080` on an internet browser on the Linux machine running the ODE and scroll to the bottom of the page to the console. A steady stream of output should be displaying the now decoded BSM messages that the ODE is receiving over UDP IPv4.
+3. If you would like to change the port from 46800 to another port, you can change this in the docker-compose.yml on line 42. The number on the left of the colon is the host machine’s port and it should be pointing to a port that has incoming RSU traffic over UDP. The number on the right of the colon is the ODE docker container’s port that the host machine’s traffic will be redirected to. It is recommended to only change the port number on the left of the colon. You will need to restart the docker containers once this change has been made.
+-- This is an example of the port being changed to expect UDP traffic to come in on port 5000 from the RSU: `- "5000:46800/udp"`
+4. The UDP code will already be running shortly after a successful launch of the ODE containers
+5. Open `http://localhost:8080` on an internet browser on the Linux machine running the ODE and scroll to the bottom of the page to the console. A steady stream of output should be displaying the now decoded BSM messages that the ODE is receiving over UDP IPv4.
 
 ### Image of what the console should look like: 
 ![ODE Console logs](images/RSU_to_ODE_browserconsole.png)
