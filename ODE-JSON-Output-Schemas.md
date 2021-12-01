@@ -4,10 +4,10 @@ The ODE creates POJOs for supported J2735 messages that are decoded by the ASN1_
 
 [TIM JSON Schema](TIM-JSON-Schema)
 
-SPaT JSON Schema
+[SPaT JSON Schema](SPaT-JSON-Schema)
 
-MAP JSON Schema
+[MAP JSON Schema](MAP-JSON-Schema)
 
-SSM JSON Schema
+[SSM JSON Schema](SSM-JSON-Schema)
 
-SRM JSON Schema
+[SRM JSON Schema](SRM-JSON-Schema)
