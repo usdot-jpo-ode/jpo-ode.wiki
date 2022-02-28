@@ -15,7 +15,7 @@ The following ODE sub-modules now fully support SASL authentication:
 If you are finding it difficult to keep your Kafka/Zookeeper deployment stable with the data throughput that is required of your use case or project then it might be reasonable to consider Confluent Cloud. It is always good to ensure your Kafka deployments are properly configured first, but sometimes the overhead of managing the Kafka clusters is more effort than it is worth. This can especially be the case when deploying multiple brokers of Kafka in a Kubernetes environment. Offloading the overhead to a fully managed service can be a great help.
 
 ## Deploying the ODE with Confluent Cloud as the Kafka Broker
-Deploying the ODE with Confluent Cloud as the targeted Kafka broker endpoint is easy to do once you have your own Confluent Cloud account with at least one Conflunet Cloud environment and cluster.
+Deploying the ODE with Confluent Cloud as the targeted Kafka broker endpoint is easy to do once you have your own Confluent Cloud account with at least one Confluent Cloud environment and cluster.
 
 ### <b>1. Install Confluent CLI</b>
 1. `curl -L --http1.1 https://cnfl.io/cli | sh -s -- -b /usr/local/bin`
